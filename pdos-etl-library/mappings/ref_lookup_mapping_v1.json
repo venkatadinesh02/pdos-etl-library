@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "dynamic_templates": [
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "keyword"
+          }
+        }
+      }
+    ]
+  }
+}

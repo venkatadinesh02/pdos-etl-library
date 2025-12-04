@@ -1,0 +1,91 @@
+<ruleset name="pmd">
+    <description>Sonar Profile: pmd</description>
+    <rule ref="category/java/errorprone.xml/MissingStaticMethodInNonInstantiatableClass">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/UseStringBufferLength">
+        <priority>4</priority>
+    </rule>
+    <rule ref="category/java/bestpractices.xml/UnusedPrivateField">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/IntegerInstantiation">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/ConstructorCallsOverridableMethod">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/AvoidAssertAsIdentifier">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/InstantiationToGetClass">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/StringInstantiation">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/BrokenNullCheck">
+        <priority>2</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/UnusedNullCheckInEquals">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/ClassCastExceptionWithToArray">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/design.xml/NcssTypeCount">
+        <priority>3</priority>
+        <properties>
+            <property name="minimum" value="1500"/>
+        </properties>
+    </rule>
+    <rule ref="category/java/bestpractices.xml/UnusedLocalVariable">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/UselessOperationOnImmutable">
+        <priority>2</priority>
+    </rule>
+    <rule ref="category/java/design.xml/SimplifyConditional">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/BooleanInstantiation">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/AvoidArrayLoops">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/IdempotentOperations">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/UseIndexOfChar">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/AvoidDecimalLiteralsInBigDecimalConstructor">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/design.xml/AvoidThrowingNullPointerException">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/InefficientStringBuffering">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/StringToString">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/BigIntegerInstantiation">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/performance.xml/UseArraysAsList">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/codestyle.xml/UnnecessaryLocalBeforeReturn">
+        <priority>3</priority>
+    </rule>
+    <rule ref="category/java/errorprone.xml/CloseResource">
+        <priority>3</priority>
+        <properties>
+            <property name="types" value="Connection,Statement,ResultSet"/>
+            <property name="closeTargets" value="close"/>
+        </properties>
+    </rule>
+</ruleset>

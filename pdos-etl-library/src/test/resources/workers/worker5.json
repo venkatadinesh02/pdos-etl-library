@@ -1,0 +1,402 @@
+{
+  "header": {
+    "sourceSystemExportFileName": "worker5.xml",
+    "sourceSystemExportTimestampUtc": "2020-10-28T07:00:00Z",
+    "eventIdentifier": "468932_worker5",
+    "workerSchemaVersion": "2.0",
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "PdosSourceEventType": "WORKER"
+  },
+  "sourceSystemAttributes": {
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "summary": {
+      "name": "Wes Anderson"
+    },
+    "relatedPersons": [],
+    "additionalInformation": {
+      "fMLAhours": "0",
+      "oJIDays": "0",
+      "longevityDate": "1976-04-02-08:00"
+    },
+    "sourceHeader": {
+      "workerCount": 3,
+      "documentRetentionPolicy": 30,
+      "fullFile": false,
+      "currentEntryTime": "2020-10-28T20:56:23Z",
+      "version": "34.0",
+      "priorEntryTime": "2020-10-26T05:00:00Z",
+      "priorEffectiveTime": "2020-10-26T07:00:00Z",
+      "currentEffectiveTime": "2020-11-01T07:00:00Z"
+    },
+    "status": {
+      "hireRescinded": false,
+      "active": true,
+      "activeStatusDate": "1980-04-02",
+      "rehire": false,
+      "firstDayOfWork": "1980-04-02",
+      "retired": false,
+      "seniorityDate": "1984-05-30",
+      "terminated": false
+    },
+    "personal": {
+      "emailDatas": [
+        {
+          "emailIsPublic": true,
+          "emailAddress": "wAnderson@example.org",
+          "emailType": "BUSINESS",
+          "isPrimary": true
+        }
+      ]
+    }
+  },
+  "compensations": {
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "compensationDataEntries": [
+      {
+        "basePayFrequency": "Daily",
+        "totalBasePay": "192.50",
+        "positionID": "P-42007011",
+        "allowancePlanAssignments": [
+          {
+            "amount": "0.50",
+            "allowancePlanWID": "e3463a34632452e13252983624a",
+            "name": "Sample Plan",
+            "startDate": "2021-02-16",
+            "endDate": "2021-08-15"
+          }
+        ],
+        "compensationChangeReason": "Request_Compensation_Change_Conversion_Conversion",
+        "compensationChangeReasonDescription": "Request Compensation Change > Conversion > Conversion",
+        "totalAnnualBasePay": "138084",
+        "basePayCurrency": "USD",
+        "effectiveDate": "2019-06-01"
+      }
+    ]
+  },
+  "transactionLogData": {
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "transactionLogEntries": [
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "9ef41b932fd2013be349bb2e0e059001",
+        "transactionEffectiveMoment": "2020-10-26T15:27:03Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Dependent Change - Event Lite Type for Joe Madden (3181) on 10/26/2020 08:27:03.830",
+        "transactionLogType": "Dependent Change",
+        "businessProcessEventData": {
+          "status": "Successfully Completed",
+          "completedDateTime": "2020-10-26T03:27:03Z",
+          "effectiveDate": "2020-10-20",
+          "businessProcessReason": "Data Changes > Change Job Details",
+          "businessProcessReasonCategoryText": "Data Changes",
+          "businessProcessReasonText": "Change Job Details",
+          "businessProcessName": "Dependent Event",
+          "employeeID": "3181",
+          "wid": "9ef41b932fd2013be349bb2e0e059001"
+        }
+      },
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "9ef41b932fd201676177ad2e0e058001",
+        "transactionEffectiveMoment": "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Dependent Event: Joe Madden (3181) - Dispatcher on 10/26/2020",
+        "transactionLogType": "Dependent Event",
+        "businessProcessEventData": {
+          "wid": "9ef41b932fd201676177ad2e0e058001",
+          "businessProcessName": "Dependent Event",
+          "employeeID": "3181",
+          "completedDateTime": "2020-10-24T15:37:42Z",
+          "businessProcessReasonCategoryText": "Transfer",
+          "businessProcessReasonText": "Move to Another Manager",
+          "businessProcessReason": "Transfer > Move to Another Manager",
+          "effectiveDate": "2020-10-24",
+          "status": "Successfully Completed"
+        }
+      }
+    ],
+    "duplicateRescindList": []
+  },
+  "personalInformation": {
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "identificationDatas": [
+      {
+        "country": "US",
+        "idtype": "USA-SSN",
+        "idtypeDescription": "Social Security Number (SSN)",
+        "identification": "National",
+        "id": "787439021",
+        "expirationDate": "2020-12-31"
+      },
+      {
+        "country": "BR",
+        "idtype": "Regular",
+        "idtypeDescription": "Regular",
+        "identification": "Passport",
+        "id": "215882960",
+        "expirationDate": "2015-12-21"
+      }
+    ],
+    "name": {
+      "nameType": "Legal",
+      "firstName": "Wes",
+      "lastName": "Anderson",
+      "reportingName": "Anderson, Wes Wales",
+      "formattedName": "Wes Anderson",
+      "middleName": "Wales"
+    },
+    "birthDate": "1969-05-01",
+    "homeAddresses": [
+      {
+        "addressLineDatas": [
+          {
+            "label": "Address Line 1",
+            "value": "4030 Crowning Shore"
+          }
+        ],
+        "addressType": "HOME",
+        "isPrimary": true,
+        "postalCode": "75644",
+        "municipality": "Dallas",
+        "region": "Texas",
+        "country": "US",
+        "addressIsPublic": "false"
+      }
+    ]
+  },
+  "eeocInformation": {
+    "ethnicities": [
+      {
+        "ethnicityCode": "USA_White",
+        "ethnicityCodeDescription": "White (Not Hispanic or Latino) (United States of America)"
+      }
+    ],
+    "hispanicOrLatino": false,
+    "genderDescription": "Male",
+    "citizenshipStatuses": [
+      {
+        "citizenshipStatusCode": "USA_Citizen",
+        "citizenshipStatusCodeDescription": "Citizen (United States of America)"
+      }
+    ],
+    "maritalStatus": "USA_Married",
+    "maritalStatusDescription": "Married (United States of America)"
+  },
+  "worker": {
+    "personnelNumber": "468932",
+    "originalHireDate": "1980-04-02",
+    "continuousServiceDate": "1980-04-02",
+    "personnelStatusCode": "L",
+    "personnelStatusDescription": "OnLeave",
+    "workAddresses": [
+      {
+        "addressLineDatas": [
+          {
+            "label": "Address Line 1",
+            "value": "2702 Love Field Dr"
+          }
+        ],
+        "addressType": "WORK",
+        "isPrimary": true,
+        "postalCode": "75235",
+        "municipality": "Dallas",
+        "addressIsPublic": "true",
+        "country": "US",
+        "region": "Texas",
+        "regionDescription": "TX",
+        "regionCountryDescription": "USA-TX"
+      }
+    ],
+    "workPhoneData": [
+      {
+        "formattedPhoneNumber": "+1 (310) 8392832",
+        "phoneAreaCode": "310",
+        "phoneType": "WORK",
+        "phoneNumber": "8392832",
+        "isPrimary": true,
+        "internationalPhoneCode": "1",
+        "phoneDeviceType": "Mobile",
+        "phoneIsPublic": true
+      }
+    ],
+    "workLocationCode": "HOU",
+    "workLocationCodeDescription": "TX-Houston-HOU",
+    "positionTitle": "Manager Media",
+    "jobProfileID": "746C",
+    "costCenter": {
+      "organizationType": "Cost_Center",
+      "organizationName": "Dispatch Operations",
+      "organization": "O-11000",
+      "organizationSubtype": "Cost_Center"
+    },
+    "supervisoryOrganization": {
+      "organizationType": "Supervisory",
+      "organizationName": "Dispatch - Team 6",
+      "organization": "O-50720537",
+      "organizationSubtype": "Team",
+      "department": {
+        "code": "06",
+        "name": "Flight Operations"
+      },
+      "organizationData": {
+        "additionalInformation": {
+          "code": "06",
+          "name": "Flight Operations",
+          "effectiveDate": "1900-01-01",
+          "startDate": "1900-01-01"
+        },
+        "manager": "123456",
+        "organizationDescription": "04 HDQ Station - Technical Operations (Joe Doe (123456))",
+        "primaryBusinessSiteReference": "HDQ",
+        "inactive": false,
+        "superiorOrganization": "O-41000106",
+        "organizationCode": "03",
+        "leadershipRoleAssignees": [
+          "123456"
+        ],
+        "organizationHierarchy": "/41000106/O-50720537/"
+      }
+    },
+    "leaderData": [
+      {
+        "supervisorName": "Chris Daniels",
+        "supervisorID": "36398"
+      }
+    ],
+    "additionalPositionData": [
+      {
+        "employeeType": "Regular",
+        "jobProfileData": {
+          "payRateDatas": [
+            {
+              "payRateType": "Hourly"
+            }
+          ],
+          "jobTitle": "Pilot"
+        },
+        "payRateType": "Hourly",
+        "jobCategory": "Direct_labour",
+        "excludeFromHeadcount": false,
+        "businessSiteMunicipality": "Houston",
+        "businessSiteCountry": "US",
+        "businessSiteRegion": "Texas",
+        "businessSitePostalCode": "75235",
+        "managementLevel": "Individual_Contributor",
+        "organizationDatas": [
+          {
+            "organizationType": "Company",
+            "organizationName": "Southwest Airlines Co.",
+            "organization": "9001",
+            "organizationSubtype": "Company",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "inactive": false,
+              "organizationCode": "9001",
+              "organizationDescription": "Southwest Airlines Co."
+            }
+          },
+          {
+            "organizationType": "Cost_Center_Hierarchy",
+            "organizationName": "ALL Southwest Cost Centers",
+            "organization": "CUSTOM_ORGANIZATION-6-1",
+            "organizationSubtype": "Cost_Center",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "manager": "95915",
+              "organizationDescription": "ALL Southwest Cost Centers",
+              "inactive": false,
+              "leadershipRoleAssignees": [
+                "95915"
+              ]
+            }
+          }
+        ],
+        "primaryPosition": true,
+        "positionID": "P-42007011",
+        "businessTitle": "Dispatcher",
+        "positionTimeTypes": [
+          "Part_time"
+        ],
+        "jobExempt": false,
+        "jobFamilies": [
+          "Operations_Control"
+        ],
+        "jobClassificationDatas": [
+          {
+            "jobClassificationGroup": "USA_OCC",
+            "jobClassification": "USA_OCC_9040",
+            "jobClassificationDescription": "OCC 9040 Description",
+            "jobClassificationGroupDescription": "OCC"
+          },
+          {
+            "jobClassificationGroup": "USA_Working_Style",
+            "jobClassification": "USA_WORK_STYLE_WS1",
+            "jobClassificationDescription": "WS1 - At Headquarters",
+            "jobClassificationGroupDescription": "Work Style"
+          },
+          {
+            "jobClassificationGroup": "USA_Travel_Expense_Type",
+            "jobClassification": "USA_Travel_Expense_All_Other_Employees",
+            "jobClassificationDescription": "Travel Expense Type - All Other Employees",
+            "jobClassificationGroupDescription": "Travel Expense Type"
+          },
+          {
+            "jobClassificationGroup": "USA_Remote_Work_Class",
+            "jobClassification": "USA_RWOP",
+            "jobClassificationDescription": "RWOP Description",
+            "jobClassificationGroupDescription": "Remote Work Class"
+          },
+          {
+            "jobClassificationGroup": "USA_AAP",
+            "jobClassification": "USA_AAP_2G",
+            "jobClassificationDescription": "AAP 26 Description",
+            "jobClassificationGroupDescription": "AAP"
+          },
+          {
+            "jobClassificationGroup": "USA_GL",
+            "jobClassification": "USA_GL_2660",
+            "jobClassificationDescription": "GL 2660 Description",
+            "jobClassificationGroupDescription": "GL"
+          },
+          {
+            "jobClassificationGroup": "USA_FAA_SS",
+            "jobClassification": "USA_FAASS_Aircraft_Dispatcher",
+            "jobClassificationDescription": "USA_FAASS_Aircraft_Dispatcher Description",
+            "jobClassificationGroupDescription": "FAA_SS"
+          },
+          {
+            "jobClassificationGroup": "USA_BC",
+            "jobClassification": "USA_BC1",
+            "jobClassificationDescription": "BC1 Description",
+            "jobClassificationGroupDescription": "BC"
+          },
+          {
+            "jobClassificationGroup": "USA_Payroll_Area",
+            "jobClassification": "USA_NonCrew",
+            "jobClassificationDescription": "NonCrew Description",
+            "jobClassificationGroupDescription": "Payroll Area"
+          },
+          {
+            "jobClassificationGroup": "USA_EEO_1",
+            "jobClassification": "USA_EEO_1_2",
+            "jobClassificationDescription": "USA_EEO_1_2 Description",
+            "jobClassificationGroupDescription": "EEO_1"
+          },
+          {
+            "jobClassificationGroup": "USA_Background _Check_Pkg",
+            "jobClassificationGroupDescription": "Background Check",
+            "jobClassification": "USA_BACKGROUND_D_S",
+            "jobClassificationDescription": "D.S - Package D - Safety Sensitive (Background Check Package-United States of America)"
+          }
+        ],
+        "effectiveDate": "1980-04-02"
+      }
+    ]
+  }
+}

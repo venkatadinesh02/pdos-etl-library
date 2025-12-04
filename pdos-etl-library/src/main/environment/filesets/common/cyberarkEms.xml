@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+                       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- ####################### Bean definitions for LDAP ID/password ####################### -->
+	<bean id="emsPsdkReq" class="javapasswordsdk.PSDKPasswordRequest">
+		<property name="appID" value="${odsr.cyberark.appid}" />
+		<property name="safe" value="${cyber.ark.ems.safe}" />
+		<property name="object" value="${cyber.ark.ems.object}" />
+		<property name="folder" value="${cyber.ark.folder}" />
+		<property name="reason" value="$${service.name}-$${service.version}" />
+	</bean>
+
+	<bean id="emsCyberArkCredential" class="org.springframework.beans.factory.config.MethodInvokingFactoryBean" scope="prototype">
+		<property name="targetClass">
+			<value>javapasswordsdk.PasswordSDK</value>
+		</property>
+		<property name="targetMethod">
+			<value>getPassword</value>
+		</property>
+		<property name="arguments">
+			<ref bean="emsPsdkReq" />
+		</property>
+	</bean>
+
+	<bean id="emsCyberArkPassword" class="org.springframework.beans.factory.config.MethodInvokingFactoryBean" scope="prototype">
+		<property name="targetObject">
+			<ref bean="emsCyberArkCredential" />
+		</property>
+		<property name="targetMethod">
+			<value>getContent</value>
+		</property>
+	</bean>
+
+	<!-- The username and password beans are defined with scope "prototype" so that they are rebuilt every time they're accessed (which, because 
+		of caching, shouldn't be too often). This will allow expired usernames and passwords to be refreshed (assuming the bean configuration is changed 
+		to use cyberark). -->
+	<bean id="emsPassword" class="java.lang.String" scope="prototype">
+		<constructor-arg ref="emsCyberArkPassword" />
+	</bean>
+
+</beans>

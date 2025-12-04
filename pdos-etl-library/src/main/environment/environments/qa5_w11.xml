@@ -1,0 +1,11 @@
+<environment>
+    <filesets>
+        <fileset>qa5_w11</fileset>
+        <fileset>common</fileset>
+    </filesets>
+    <patterns>
+        <pattern>*.qa5_w11</pattern>
+        <pattern>*.qa</pattern>
+        <pattern>*</pattern>
+    </patterns>
+</environment>

@@ -1,0 +1,17 @@
+<Socket name="SysLogServiceSocket" host="127.0.0.1" port="1356" protocol="TCP" connectTimeoutMillis="1000"
+        reconnectionDelayMillis="5000">
+<Rfc5424Layout appName="PDOS" includeMDC="true" facility="${env}" enterpriseNumber="16700" newLine="true"
+               mdcId="mdc" id="version 2.0" exceptionPattern="%ex{full}"
+               useTlsMessageFormat="true">
+    <LoggerFields>
+        <KeyValuePair key="thread" value="%t"/>
+        <KeyValuePair key="logType" value="Log"/>
+        <KeyValuePair key="component" value="${service.name}"/>
+        <KeyValuePair key="sourceType" value="Application"/>
+        <KeyValuePair key="priority" value="%p"/>
+        <KeyValuePair key="category" value="AUDIT"/>
+        <KeyValuePair key="version" value="${pdos.orchestration.service.version}"/>
+        <KeyValuePair key="tag" value="%c"/>
+    </LoggerFields>
+</Rfc5424Layout>
+</Socket>

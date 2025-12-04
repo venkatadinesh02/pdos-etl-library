@@ -1,0 +1,22 @@
+{
+  "PPI": {
+    "first": "alan",
+    "middle": "maddison",
+    "last": "keith",
+    "nickname": "matt",
+    "effectiveDate": ""
+  },
+  "id": "10503",
+  "worker": {
+    "personnelNumber": "10503"
+  },
+  "Job": {
+    "homecity": "DAL",
+    "workingcity": "BRG",
+    "priorCities": ["AUS","ATX"]
+  },
+  "address": {
+    "street": "1234 Someplace Ave | Apt 404",
+    "region": "Texas"
+  }
+}

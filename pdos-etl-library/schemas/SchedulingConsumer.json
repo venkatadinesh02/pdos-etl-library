@@ -1,0 +1,40 @@
+{
+  "title": "SchedulingConsumer",
+  "allOf": [
+    {
+      "$ref": "#/definitions/Consumer"
+    },
+    {
+      "properties": {
+        "schedulingAttributes": {
+          "type": "object",
+          "properties": {
+            "frequency": {
+              "type": "string",
+              "description": "quartz chron"
+            },
+            "quartzJobName": {"type": "string"},
+            "lastScheduledJobTimestamp": {"type": "string"},
+            "lastSuccessfulJobTimestamp": {"type": "string"},
+            "nextScheduledJobTimestamp": {"type": "string"},
+            "outputLocations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "archiveLocations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+                }
+              },
+            "manuallyTriggerable": {"type": "boolean"},
+            "fileTransferProtocol": {"type": "string"}
+          }
+        }
+      }
+    }
+  ]
+}
+

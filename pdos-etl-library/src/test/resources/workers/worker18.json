@@ -1,0 +1,46 @@
+{
+  "header" : {
+    "sourceSystemExportFileName" : null,
+    "sourceSystemExportTimestampUtc" : "2022-03-19T19:36:41Z",
+    "eventIdentifier" : null,
+    "workerSchemaVersion" : "2.0",
+    "nodeLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "PdosSourceEventType" : "WORKER",
+    "pdosLastUploadTimestamp" : "2022-11-09T18:22:05Z",
+    "pdosFirstUploadTimestamp" : "2022-03-19T19:36:41Z",
+    "pdosRevisionNumber" : 1
+  },
+  "body" : {
+    "id" : "43124324",
+    "workerType" : "Employee",
+    "firstName" : "Joseph",
+    "lastName" : "Madden",
+    "gender" : "Male",
+    "dateOfBirth" : "1951-03-29",
+    "cityOfBirth" : "Houston",
+    "regionOfBirth" : "CO",
+    "countryOfBirth" : "US",
+    "citizenshipStatusCodes" : [
+      "RUS_Citizen",
+      "USA_Citizen"
+    ],
+    "jobProfileId" : "DP01",
+    "unionMembership" : null,
+    "terminationDate" : null,
+    "personnelStatusCode" : "A",
+    "regionOfBirthLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "terminationDateLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "personnelStatusCodeLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "idLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "lastNameLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "firstNameLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "countryOfBirthLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "citizenshipStatusCodesLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "genderLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "jobProfileIdLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "workerTypeLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "cityOfBirthLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "unionMembershipLastModifiedTime" : "2022-03-19T19:36:41Z",
+    "dateOfBirthLastModifiedTime" : "2022-03-19T19:36:41Z"
+  }
+}

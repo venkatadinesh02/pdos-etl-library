@@ -1,0 +1,156 @@
+{
+	"settings": {
+		"index.mapping.ignore_malformed": false
+	},
+	"mappings": {
+		"dynamic": false,
+		"properties": {
+			"applicationName": {
+				"type": "keyword"
+			},
+			"consumerType": {
+				"type": "keyword"
+			},
+			"contactEmail": {
+				"type": "keyword"
+			},
+			"description": {
+				"type": "text"
+			},
+			"environments": {
+				"type": "keyword"
+			},
+			"id": {
+				"type": "keyword"
+			},
+			"isActive": {
+				"type": "boolean"
+			},
+			"lastModifiedTimestamp": {
+				"type": "date",
+				"format": "date_time_no_millis"
+			},
+			"registeredTimestamp": {
+				"type": "date",
+				"format": "date_time_no_millis"
+			},
+			"schedulingAttributes": {
+				"properties": {
+					"archiveLocations": {
+						"type": "keyword"
+					},
+					"fileTransferProtocol": {
+						"type": "keyword"
+					},
+					"frequency": {
+						"type": "keyword"
+					},
+					"lastScheduledJobTimestamp": {
+						"type": "date",
+						"format": "date_time_no_millis"
+					},
+					"lastSuccessfulJobTimestamp": {
+						"type": "date",
+						"format": "date_time_no_millis"
+					},
+					"manuallyTriggerable": {
+						"type": "boolean"
+					},
+					"nextScheduledJobTimestamp": {
+						"type": "date",
+						"format": "date_time_no_millis"
+					},
+					"outputLocations": {
+						"type": "keyword"
+					},
+					"quartzJobName": {
+						"type": "keyword"
+					}
+				}
+			},
+			"preregisteredQueries": {
+				"type": "nested",
+				"properties": {
+					"locationType": {
+						"type": "keyword"
+					},
+					"location": {
+						"type": "keyword"
+					},
+					"query": {
+						"type": "text"
+					}
+				}
+			},
+			"transformSchema": {
+				"type": "nested",
+				"properties": {
+					"fieldTransforms": {
+						"type": "nested",
+						"properties": {
+							"fieldName": {
+								"type": "keyword"
+							},
+							"transformation": {
+								"type": "keyword"
+							}
+						}
+					},
+					"transformMetadata": {
+						"properties": {
+							"dateFormat": {
+								"type": "keyword"
+							},
+							"encryptionAttributes": {
+								"properties": {
+									"key": {
+										"type": "keyword"
+									},
+									"type": {
+										"type": "keyword"
+									}
+								}
+							},
+							"fileDelimiter": {
+								"type": "keyword"
+							},
+							"fileEncoding": {
+								"type": "keyword"
+							},
+							"fileNameTemplate": {
+								"type": "keyword"
+							},
+							"fileType": {
+								"type": "keyword"
+							},
+							"footer": {
+								"type": "text"
+							},
+							"header": {
+								"type": "text"
+							},
+							"nullDateFormat": {
+								"type": "keyword"
+							},
+							"nullFormat": {
+								"type": "keyword"
+							},
+							"sortBy": {
+								"type": "keyword"
+							},
+							"sortingDirection": {
+								"type": "keyword"
+							}
+						}
+					}
+				}
+			},
+			"consumerSchemaVersion": {
+				"type": "keyword"
+			},
+			"changelog": {
+				"type": "text"
+			}
+		}
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "fields": [
+    {"employeeId": "#id"},
+    {"PPI.name": "CombineWithSpaces(IfEmpty($PPI.nickname,$PPI.first),`#10`, TakeFirstLetter($PPI.middle),`apple`,$PPI.last)"}
+  ]
+}

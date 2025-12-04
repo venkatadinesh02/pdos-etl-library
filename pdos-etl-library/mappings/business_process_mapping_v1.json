@@ -1,0 +1,97 @@
+{
+  "settings": {
+    "analysis": {
+      "normalizer": {
+        "sanitized": {
+          "type": "custom",
+          "char_filter": [],
+          "filter": [
+            "lowercase",
+            "asciifolding"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic_templates": [
+      {
+        "times": {
+          "match": "*Time*",
+          "mapping" : {
+            "type": "date",
+            "format": "date_time_no_millis"
+          }
+        }
+      },
+      {
+        "date": {
+          "match": "*Date*",
+          "mapping" : {
+            "type": "date",
+            "format": "yyyy-MM-dd"
+          }
+        }
+      },
+      {
+        "descriptions" : {
+          "match": "*Text",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "identification" : {
+          "match": "*ID",
+          "mapping": {
+            "type": "keyword"
+          }
+        }
+      },
+      {
+        "workdayIdentifier" : {
+          "match": "*wid",
+          "mapping": {
+            "type": "keyword"
+          }
+        }
+      },
+      {
+        "simpleDescriptions" :
+        {
+          "match": "*Text",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

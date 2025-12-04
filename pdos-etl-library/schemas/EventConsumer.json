@@ -1,0 +1,20 @@
+{
+  "title":"EventConsumer",
+  "allOf": [
+    {
+      "$ref": "#/definitions/Consumer"
+    },
+    {
+      "properties":{
+        "eventingAttributes":{"type":"object",
+          "properties":{
+            "frequency":{"type":"number"},
+            "consumerSelector":{"type":"string"},
+            "topicName":{"type":"string"},
+            "queueName":{"type":"string"}
+          }
+        }
+      }
+    }
+  ]
+}

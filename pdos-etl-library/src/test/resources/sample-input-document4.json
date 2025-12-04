@@ -1,0 +1,23 @@
+{
+  "PPI": {
+    "first": "Melody",
+    "middle": "",
+    "last": "keith",
+    "nickname": "\"Mel\"",
+    "effectiveDate": ""
+  },
+  "id": "105029",
+  "worker": {
+    "personnelNumber": "105029"
+  },
+  "Job": {
+    "homecity": "DAL",
+    "workingcity": null,
+    "priorCities": ["AUS","ATX"]
+  },
+  "address": {
+    "street": "1234 Someplace Ave \n Down Under",
+    "region": "California",
+    "state": "California \r\n"
+  }
+}

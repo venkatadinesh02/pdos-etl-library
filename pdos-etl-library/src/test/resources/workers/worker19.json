@@ -1,0 +1,46 @@
+{
+  "header" : {
+    "sourceSystemExportFileName" : null,
+    "sourceSystemExportTimestampUtc" : "2022-10-10T19:36:41Z",
+    "eventIdentifier" : null,
+    "workerSchemaVersion" : "2.0",
+    "nodeLastModifiedTime" : "2022-10-27T19:36:41Z",
+    "PdosSourceEventType" : "WORKER",
+    "pdosLastUploadTimestamp" : "2022-10-25T18:38:00Z",
+    "pdosFirstUploadTimestamp" : "2022-11-11T00:00:00Z",
+    "pdosRevisionNumber" : 1
+  },
+  "body" : {
+    "id" : "300",
+    "workerType" : "Contractor",
+    "firstName" : "Clark",
+    "lastName" : "Kent",
+    "gender" : "Male",
+    "dateOfBirth" : "1972-03-29",
+    "cityOfBirth" : "New York City",
+    "regionOfBirth" : "NY",
+    "countryOfBirth" : "USA",
+    "citizenshipStatusCodes" : [
+      "FRA_Citizen",
+      "RUS_Citizen"
+    ],
+    "jobProfileId" : "DP01",
+    "unionMembership" : null,
+    "terminationDate" : null,
+    "personnelStatusCode" : "L",
+    "regionOfBirthLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "terminationDateLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "personnelStatusCodeLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "idLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "lastNameLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "firstNameLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "countryOfBirthLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "citizenshipStatusCodesLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "genderLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "jobProfileIdLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "workerTypeLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "cityOfBirthLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "unionMembershipLastModifiedTime" : "2022-10-31T19:36:41Z",
+    "dateOfBirthLastModifiedTime" : "2022-10-31T19:36:41Z"
+  }
+}

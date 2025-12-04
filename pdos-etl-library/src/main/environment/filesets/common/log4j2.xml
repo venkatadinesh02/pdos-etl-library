@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration xmlns:xi="http://www.w3.org/2001/XInclude" status="WARN">
+    <!-- region Properties -->
+    <Properties>
+        <Property name="appenderFormat">%d{yyyy-MM-dd}T%d{HH:mm:ss.SSS}{UTC} UTC %-5p [%t] %X (%c{3}) - %m%n</Property>
+        <Property name="basePath">${log.path}/</Property>
+        <Property name="baseFileName">${log.path}/${service.name}</Property>
+        <Property name="dateFormat">%d{MM-dd-yyyy-HH-mm}</Property>
+        <Property name="levelName">%level{ERROR=High, WARN=Medium, INFO=Low}</Property>
+        <Property name="loggingAlertFileName">${logging.alert.file}</Property>
+        <Property name="host">${logging.host.name}</Property>
+    </Properties>
+    <!-- endregion -->
+
+    <!-- region Appenders -->
+    <Appenders>
+
+        <!-- region Console -->
+        <Console name="CONSOLE">
+            <PatternLayout>
+                <pattern>$${appenderFormat}</pattern>
+            </PatternLayout>
+        </Console>
+        <!-- endregion -->
+
+        <!-- region Rolling -->
+        <RollingFile name="SERVICE_APPENDER"
+                     fileName="$${baseFileName}.log"
+                     filePattern="$${baseFileName}.$${dateFormat}.log.%i"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <pattern>$${appenderFormat}</pattern>
+            </PatternLayout>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="60"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="25">
+                <Delete basePath="$${basePath}" maxDepth="1">
+                    <IfFileName glob="${service.name}.*.log.*">
+                        <IfLastModified age="3d"/>
+                    </IfFileName>
+                </Delete>
+            </DefaultRolloverStrategy>
+        </RollingFile>
+
+        <RollingFile name="AUDIT_APPENDER"
+                     fileName="$${baseFileName}.audit.log"
+                     filePattern="$${baseFileName}.audit.$${dateFormat}.log.%i"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <pattern>$${appenderFormat}</pattern>
+            </PatternLayout>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="60"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="25">
+                <Delete basePath="$${basePath}" maxDepth="1">
+                    <IfFileName glob="${service.name}.audit.*.log.*">
+                        <IfLastModified age="3d"/>
+                    </IfFileName>
+                </Delete>
+            </DefaultRolloverStrategy>
+        </RollingFile>
+
+        <RollingFile name="ERROR_APPENDER"
+                     fileName="$${baseFileName}.error.log"
+                     filePattern="$${baseFileName}.error.$${dateFormat}.log.%i"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <Pattern>$${appenderFormat}</Pattern>
+            </PatternLayout>
+            <Filters>
+                <ThresholdFilter level="ERROR"/>
+            </Filters>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="60"/>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="25">
+                <Delete basePath="$${basePath}" maxDepth="1">
+                    <IfFileName glob="${service.name}.error.*.log.*">
+                        <IfLastModified age="3d"/>
+                    </IfFileName>
+                </Delete>
+            </DefaultRolloverStrategy>
+        </RollingFile>
+
+        <RollingFile name="ALERT_APPENDER"
+                     fileName="$${loggingAlertFileName}"
+                     filePattern="$${loggingAlertFileName}.%i"
+                     ignoreExceptions="false">
+            <PatternLayout>
+                <Pattern>[%d{yyyy/MM/dd HH:mm:ss.SSS}{UTC} UTC][$${levelName}][${service.group}][${service.name}_${pdos.orchestration.service.version}][$${host}][%m]%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="100MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="5"/>
+        </RollingFile>
+        <!-- endregion -->
+
+        <xi:include ${logging.syslog.include.audit} />
+        <xi:include ${logging.syslog.include.service} />
+    </Appenders>
+    <!-- endregion -->
+
+    <!--region Loggers-->
+    <Loggers>
+        <Logger name="${itops.logger.name}" additivity="false" level="${logging.service.level}">
+            <AppenderRef ref="SERVICE_APPENDER"/>
+            <AppenderRef ref="ALERT_APPENDER"/>
+            ${logging.syslog.appender.service}
+            ${logging.console.appender}
+        </Logger>
+
+        <Logger name="AUDIT.com.swacorp.ebs.async.si.log.AuditLogger" additivity="false"
+                level="${logging.service.level}">
+            <AppenderRef ref="AUDIT_APPENDER"/>
+            ${logging.syslog.appender.audit}
+            ${logging.console.appender}
+        </Logger>
+
+        <Logger name="org.springframework.jms.connection" additivity="false" level="INFO">
+            <AppenderRef ref="SERVICE_APPENDER"/>
+            ${logging.syslog.appender.service}
+            ${logging.console.appender}
+        </Logger>
+
+
+        <Logger name="org.springframework.transaction.support.AbstractPlatformTransactionManager" additivity="false"
+                level="INFO">
+            <AppenderRef ref="SERVICE_APPENDER"/>
+            ${logging.syslog.appender.service}
+            ${logging.console.appender}
+        </Logger>
+
+        <Logger name="org.springframework.beans.factory.support" additivity="false" level="INFO">
+            <AppenderRef ref="SERVICE_APPENDER"/>
+            ${logging.syslog.appender.service}
+            ${logging.console.appender}
+        </Logger>
+
+        <Root level="${logging.root.level}">
+            <AppenderRef ref="SERVICE_APPENDER"/>
+            <AppenderRef ref="ERROR_APPENDER"/>
+            ${logging.syslog.appender.service}
+            ${logging.console.appender}
+        </Root>
+    </Loggers>
+    <!--endregion-->
+</Configuration>

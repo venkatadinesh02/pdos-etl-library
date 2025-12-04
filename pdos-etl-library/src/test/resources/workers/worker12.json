@@ -1,0 +1,472 @@
+{
+  "header": {
+    "sourceSystemExportFileName": "worker12.xml",
+    "sourceSystemExportTimestampUtc": "2020-10-28T07:00:00Z",
+    "eventIdentifier": "528111_worker12",
+    "workerSchemaVersion": "2.0",
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "PdosSourceEventType": "WORKER"
+  },
+  "sourceSystemAttributes": {
+    "summary": {
+      "name": "Joey Madden"
+    },
+    "personal": {},
+    "status": {
+      "active": true,
+      "activeStatusDate": "2020-01-01",
+      "firstDayOfWork": "2020-01-01",
+      "retired": false,
+      "seniorityDate": "2020-01-01",
+      "terminated": false,
+      "hireRescinded": false,
+      "rehire": false
+    },
+    "relatedPersons": [
+      {
+        "relatedPersonID": "99b681256ba60101ad121eb4dcbf0005",
+        "relatedPersonTypes": [
+          "Emergency Contact"
+        ],
+        "relationship": "Parent",
+        "nameDatas": [
+          {
+            "nameType": "Legal",
+            "firstName": "Joe",
+            "lastName": "Madden",
+            "formattedName": "Joe Madden",
+            "reportingName": "Joe Madden"
+          }
+        ],
+        "addressDatas": [
+          {
+            "addressType": "HOME",
+            "addressIsPublic": "false",
+            "isPrimary": true,
+            "municipality": "San Diego",
+            "submunicipality": [
+              "unknown"
+            ],
+            "region": "California",
+            "subregion": [
+              "unknown"
+            ],
+            "postalCode": "75244",
+            "country": "US",
+            "regionDescription": "CA",
+            "regionCountryDescription": "USA-CA"
+          }
+        ],
+        "phoneDatas": [
+          {
+            "phoneType": "HOME",
+            "phoneDeviceType": "Landline",
+            "phoneIsPublic": false,
+            "isPrimary": true,
+            "formattedPhoneNumber": "+1 (555) 1234444",
+            "internationalPhoneCode": "1",
+            "phoneAreaCode": "555",
+            "phoneNumber": "1234444"
+          }
+        ]
+      }
+    ],
+    "additionalInformation": {
+      "fMLAhours": "0",
+      "unionSeniorityDate": "2020-01-01",
+      "vacationDays": "0",
+      "intCASSEffectiveDate": "2020-01-08",
+      "intCASSStatus": "R-Revoked",
+      "sWACASSEffectiveDate": "2020-01-08",
+      "unionActiveDate": "2020-01-01",
+      "unionMembership": "Ramp/Op/Prov - TWU 555 (06)",
+      "externalDisabilityStatus": "No, I Don't Have A Disability, Or A History/Record Of Having A Disability",
+      "unionRequired": "Required",
+      "wNSLISeniority": "2020-01-01",
+      "dualSeniorityDate": "2020-01-01",
+      "oJIDays": "0",
+      "adjustedStepDate": "2020-01-01",
+      "sickDays": "0",
+      "workLocationTimeZone": "PST",
+      "seniorityRankingNumber": "0",
+      "mailCode": "HNL 3RO",
+      "supervisorPositionID": "P-10000000",
+      "unionStartDate": "2020-01-01",
+      "unionMembershipType": "Regular - Active - Pays Dues",
+      "militarySpouse": "No - I have never been a military/veteran spouse",
+      "kCMStatus": "R-Revoked",
+      "kCMEffectiveDate": "2020-01-01",
+      "yearsOfService": "0",
+      "sWACASSStatus": "R-Revoked"
+    },
+    "sourceHeader": {
+      "version": "34.0",
+      "priorEntryTime": "2022-04-17T05:00:00Z",
+      "currentEntryTime": "2022-06-16T14:22:00Z",
+      "priorEffectiveTime": "2022-04-17T07:00:00Z",
+      "currentEffectiveTime": "2022-06-16T07:00:00Z",
+      "fullFile": true,
+      "documentRetentionPolicy": 30,
+      "workerCount": 1
+    },
+    "lastModifiedDate": "2022-06-16T07:00:00Z",
+    "nodeLastModifiedTime": "2022-06-16T07:00:00Z"
+  },
+  "compensations": {
+    "nodeLastModifiedTime": "2021-05-22T05:00:00Z",
+    "compensationDataEntries": [
+      {
+        "basePayFrequency": "Semimonthly",
+        "totalBasePay": "7654.3",
+        "positionID": "P-12314521",
+        "allowancePlanAssignments": [
+          {
+            "amount": "0.50",
+            "allowancePlanWID": "e3463a34632452e13252983624a",
+            "name": "Sample Plan",
+            "startDate": "2021-07-12",
+            "endDate": "2021-12-12"
+          }
+        ],
+        "compensationChangeReason": "Request_Compensation_Change_Conversion_Conversion",
+        "compensationChangeReasonDescription": "Request Compensation Change > Conversion > Conversion",
+        "totalAnnualBasePay": "183703.2",
+        "basePayCurrency": "USD",
+        "effectiveDate": "2020-01-01"
+      }
+    ]
+  },
+  "transactionLogData": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "transactionLogEntries": [
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "0ccf9515d2930111e4f2d5d97b0a4a2e",
+        "transactionEffectiveMoment": "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Compensation Change: Roni Mars (3181) - 50239427 Customer Contract Service Lead",
+        "transactionLogType": "Propose Compensation Change"
+      }
+    ]
+  },
+  "personalInformation": {
+    "nodeLastModifiedTime": "2020-10-28T07:00:00Z",
+    "identificationData": [
+      {
+        "country": "US",
+        "idtype": "USA-SSN",
+        "idtypeDescription": "Social Security Number (SSN)",
+        "identification": "National",
+        "id": "123456789",
+        "expirationDate": "2020-12-31"
+      },
+      {
+        "country": "US",
+        "idtype": "USA-SSN",
+        "idtypeDescription": "Social Security Number (SSN)",
+        "identification": "National",
+        "id": "123456789",
+        "expirationDate": "2020-12-31"
+      },
+      {
+        "country": "US",
+        "idtype": "Regular",
+        "idtypeDescription": "Regular",
+        "identification": "Passport",
+        "id": "211222112",
+        "expirationDate": "2018-12-31"
+      }
+    ],
+    "name": {
+      "nameType": "Legal",
+      "firstName": "Joseph",
+      "lastName": "Madden",
+      "reportingName": "Madden, Joseph M",
+      "formattedName": "Joseph Madden",
+      "middleName": "M"
+    },
+    "workEmailAddress": {
+      "emailIsPublic": true,
+      "emailAddress": "Joe.Madden@example.com",
+      "emailType": "WORK",
+      "isPrimary": true
+    },
+    "birthDate": "1951-03-29",
+    "homeAddresses": [
+      {
+        "addressType": "HOME",
+        "addressUsages": [
+          "Permanent"
+        ],
+        "addressIsPublic": "false",
+        "isPrimary": true,
+        "addressLineDatas": [
+          {
+            "value": "1234 LUV Dr",
+            "label": "Address Line 1"
+          },
+          {
+            "value": "Apt 123",
+            "label": "Address Line 2"
+          },
+          {
+            "value": "Dallas",
+            "label": "Address Line 3"
+          }
+        ],
+        "municipality": "Dallas",
+        "region": "Texas",
+        "postalCode": "75441",
+        "country": "US",
+        "regionDescription": "TX",
+        "regionCountryDescription": "USA-TX"
+      }
+    ],
+    "phoneData": [
+      {
+        "formattedPhoneNumber": "+1 (469) 2487779",
+        "phoneAreaCode": "469",
+        "phoneType": "HOME",
+        "phoneNumber": "2487779",
+        "isPrimary": true,
+        "internationalPhoneCode": "1",
+        "phoneDeviceType": "Landline",
+        "phoneIsPublic": false
+      }
+    ]
+  },
+  "eeocInformation": {
+    "ethnicities": [
+      {
+        "ethnicityCode": "USA_White",
+        "ethnicityCodeDescription": "White (Not Hispanic or Latino) (United States of America)"
+      }
+    ],
+    "hispanicOrLatino": false,
+    "genderDescription": "Male",
+    "citizenshipStatuses": [
+      {
+        "citizenshipStatusCode": "USA_Citizen",
+        "citizenshipStatusCodeDescription": "Citizen (United States of America)"
+      }
+    ],
+    "maritalStatus": "USA_Single",
+    "maritalStatusDescription": "Single (United States of America)"
+  },
+  "worker": {
+    "personnelNumber": "528112",
+    "originalHireDate": "1980-04-02",
+    "continuousServiceDate": "1990-04-02",
+    "personnelStatusCode": "A",
+    "personnelStatusDescription": "Active",
+    "workAddresses": [
+      {
+        "addressLineDatas": [
+          {
+            "label": "Address Line 1",
+            "value": "1234 LUV Dr"
+          }
+        ],
+        "addressType": "HOME",
+        "isPrimary": true,
+        "postalCode": "75235",
+        "municipality": "Dallas",
+        "addressIsPublic": "true",
+        "country": "US",
+        "region": "Texas",
+        "regionDescription": "TX",
+        "regionCountryDescription": "USA-TX"
+      }
+    ],
+    "workPhoneData": [
+      {
+        "formattedPhoneNumber": "+1 (214) 4835849",
+        "phoneAreaCode": "214",
+        "phoneType": "WORK",
+        "phoneNumber": "4835849",
+        "isPrimary": true,
+        "internationalPhoneCode": "1",
+        "phoneDeviceType": "Landline",
+        "phoneIsPublic": true
+      }
+    ],
+    "workLocationCode": "HDQ",
+    "workLocationCodeDescription": "TX-Headquarters-HDQ",
+    "positionTitle": "Dispatcher",
+    "jobProfileID": "DP01",
+    "costCenter": {
+      "organizationType": "Cost_Center",
+      "organizationName": "Dispatch Operations",
+      "organization": "O-11000",
+      "organizationSubtype": "Cost_Center"
+    },
+    "supervisoryOrganization": {
+      "organizationType": "Supervisory",
+      "organizationName": "Dispatch - Team 6",
+      "organization": "O-50720537",
+      "organizationSubtype": "Team",
+      "department": {
+        "code": "04",
+        "name": "Technical Operations"
+      },
+      "organizationData": {
+        "additionalInformation": {
+          "code": "04",
+          "name": "Technical Operations",
+          "effectiveDate": "1900-01-01",
+          "startDate": "1900-01-01"
+        },
+        "manager": "123456",
+        "organizationDescription": "04 HDQ Station - Technical Operations (Joe Doe (123456))",
+        "primaryBusinessSiteReference": "HDQ",
+        "inactive": false,
+        "superiorOrganization": "O-41000106",
+        "organizationCode": "03",
+        "leadershipRoleAssignees": [
+          "123456"
+        ],
+        "organizationHierarchy": "/41000106/O-50720537/"
+      }
+    },
+    "leaderData": [
+      {
+        "supervisorName": "Chris Daniels",
+        "supervisorID": "36398"
+      }
+    ],
+    "additionalPositionData": [
+      {
+        "employeeType": "Regular",
+        "jobProfileData": {
+          "payRateDatas": [
+            {
+              "payRateType": "Salary"
+            }
+          ],
+          "jobTitle": "Tech Ops"
+        },
+        "payRateType": "Salary",
+        "jobCategory": "Direct_Labor",
+        "excludeFromHeadcount": false,
+        "businessSiteMunicipality": "Dallas",
+        "businessSiteCountry": "US",
+        "businessSiteRegion": "Texas",
+        "businessSitePostalCode": "75235",
+        "managementLevel": "Individual_Contributor",
+        "organizationDatas": [
+          {
+            "organizationType": "Company",
+            "organizationName": "Southwest Airlines Co.",
+            "organization": "9001",
+            "organizationSubtype": "Company",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "inactive": false,
+              "organizationCode": "9001",
+              "organizationDescription": "Southwest Airlines Co."
+            }
+          },
+          {
+            "organizationType": "Cost_Center_Hierarchy",
+            "organizationName": "ALL Southwest Cost Centers",
+            "organization": "CUSTOM_ORGANIZATION-6-1",
+            "organizationSubtype": "Cost_Center",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "manager": "95915",
+              "organizationDescription": "ALL Southwest Cost Centers",
+              "inactive": false,
+              "leadershipRoleAssignees": [
+                "95915"
+              ]
+            }
+          }
+        ],
+        "primaryPosition": true,
+        "positionID": "P-42007011",
+        "businessTitle": "Dispatcher",
+        "positionTimeTypes": [
+          "Full_time"
+        ],
+        "jobExempt": false,
+        "jobFamilies": [
+          "Operations_Control"
+        ],
+        "jobClassificationDatas": [
+          {
+            "jobClassificationGroup": "USA_OCC",
+            "jobClassification": "USA_OCC_9040",
+            "jobClassificationDescription": "OCC 9040 Description",
+            "jobClassificationGroupDescription": "OCC"
+          },
+          {
+            "jobClassificationGroup": "USA_Working_Style",
+            "jobClassification": "USA_WORK_STYLE_WS1",
+            "jobClassificationDescription": "WS1 - At Headquarters",
+            "jobClassificationGroupDescription": "Work Style"
+          },
+          {
+            "jobClassificationGroup": "USA_Travel_Expense_Type",
+            "jobClassification": "USA_Travel_Expense_All_Other_Employees",
+            "jobClassificationDescription": "Travel Expense Type - All Other Employees",
+            "jobClassificationGroupDescription": "Travel Expense Type"
+          },
+          {
+            "jobClassificationGroup": "USA_Remote_Work_Class",
+            "jobClassification": "USA_RWOP",
+            "jobClassificationDescription": "RWOP Description",
+            "jobClassificationGroupDescription": "Remote Work Class"
+          },
+          {
+            "jobClassificationGroup": "USA_AAP",
+            "jobClassification": "USA_AAP_2G",
+            "jobClassificationDescription": "AAP 26 Description",
+            "jobClassificationGroupDescription": "AAP"
+          },
+          {
+            "jobClassificationGroup": "USA_GL",
+            "jobClassification": "USA_GL_2660",
+            "jobClassificationDescription": "GL 2660 Description",
+            "jobClassificationGroupDescription": "GL"
+          },
+          {
+            "jobClassificationGroup": "USA_FAA_SS",
+            "jobClassification": "USA_FAASS_Aircraft_Dispatcher",
+            "jobClassificationDescription": "USA_FAASS_Aircraft_Dispatcher Description",
+            "jobClassificationGroupDescription": "FAA_SS"
+          },
+          {
+            "jobClassificationGroup": "USA_BC",
+            "jobClassification": "USA_BC1",
+            "jobClassificationDescription": "BC1 Description",
+            "jobClassificationGroupDescription": "BC"
+          },
+          {
+            "jobClassificationGroup": "USA_Payroll_Area",
+            "jobClassification": "USA_NonCrew",
+            "jobClassificationDescription": "NonCrew Description",
+            "jobClassificationGroupDescription": "Payroll Area"
+          },
+          {
+            "jobClassificationGroup": "USA_EEO_1",
+            "jobClassification": "USA_EEO_1_2",
+            "jobClassificationDescription": "USA_EEO_1_2 Description",
+            "jobClassificationGroupDescription": "EEO_1"
+          },
+          {
+            "jobClassificationGroup": "USA_Background _Check_Pkg",
+            "jobClassificationGroupDescription": "Background Check",
+            "jobClassification": "USA_BACKGROUND_D_S",
+            "jobClassificationDescription": "D.S - Package D - Safety Sensitive (Background Check Package-United States of America)"
+          }
+        ],
+        "effectiveDate": "1980-04-02"
+      }
+    ]
+  }
+}

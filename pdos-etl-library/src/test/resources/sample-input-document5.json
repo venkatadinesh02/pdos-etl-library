@@ -1,0 +1,22 @@
+{
+  "PPI": {
+    "first": "CeeCee",
+    "middle": "",
+    "last": "plat",
+    "nickname": "CC",
+    "effectiveDate": ""
+  },
+  "id": "20",
+  "worker": {
+    "personnelNumber": "20"
+  },
+  "Job": {
+    "homecity": "DAL",
+    "workingcity": null,
+    "priorCities": ["AUS","ATX"]
+  },
+  "address": {
+    "street": "13434 Someplace Ave",
+    "region": "Tennessee"
+  }
+}

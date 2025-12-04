@@ -1,0 +1,11 @@
+<environment>
+    <filesets>
+        <fileset>qa5_hdq</fileset>
+        <fileset>common</fileset>
+    </filesets>
+    <patterns>
+        <pattern>*.qa5_hdq</pattern>
+        <pattern>*.qa</pattern>
+        <pattern>*</pattern>
+    </patterns>
+</environment>

@@ -1,0 +1,101 @@
+{
+  "header" : {
+    "PdosSourceEventType" : "CONTRACTOR",
+    "eventIdentifier" : "x10013_20220919173516",
+    "sourceSystemExportTimestampUtc" : "2022-09-19T17:35:16Z",
+    "workerSchemaVersion" : "2.1",
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "worker" : {
+    "workerType" : "contractor",
+    "userId" : "x10013",
+    "personnelNumber" : "10013",
+    "personnelStatusCode" : "T",
+    "personnelStatusDescription" : "Expired",
+    "workLocationCodeDescription" : "TX-Headquarters-HDQ",
+    "jobProfileID" : "X52A",
+    "positionTitle" : "INTL Station Manager",
+    "leaderData" : [
+      {
+        "supervisorName" : "Haq Wahaj",
+        "supervisorID" : "10010"
+      }
+    ],
+    "costCenter" : {
+      "organization" : "35001"
+    },
+    "supervisoryOrganization" : {
+      "organizationName" : "Commercial & Planning",
+      "department" : {
+        "code" : "96"
+      }
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "personalInformation" : {
+    "birthDate" : "1989-12-19",
+    "name" : {
+      "firstName" : "John",
+      "middleName" : "C",
+      "lastName" : "Green"
+    },
+    "nickname" : {
+      "firstName" : "John"
+    },
+    "identificationData" : [
+      {
+        "country" : "US",
+        "idtype" : "USA-SSN-Last4Digits",
+        "idtypeDescription" : "Last 4 digits of a Social Security Number (SSN)",
+        "identification" : "National",
+        "id" : "1111"
+      }
+    ],
+    "homeAddresses" : [
+      {
+        "municipality" : "McKinney",
+        "region" : "TX",
+        "postalCode" : "75050"
+      }
+    ],
+    "phoneData" : [
+      {
+        "formattedPhoneNumber" : "+12343212342322; 12312312",
+        "phoneAreaCode" : "234",
+        "phoneType" : "HOME",
+        "phoneNumber" : "3212342322",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Landline"
+      },
+      {
+        "formattedPhoneNumber" : "+1 (312) 5137362",
+        "phoneAreaCode" : "312",
+        "phoneType" : "HOME",
+        "phoneNumber" : "5137362",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Mobile"
+      }
+    ],
+    "personalEmailAddress" : {
+      "emailAddress" : "contractor3@makecor.com"
+    },
+    "workEmailAddress" : {
+      "emailAddress" : ""
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "sourceSystemAttributes" : {
+    "swaContractorFields" : {
+      "swaCompanyNews" : "false",
+      "swaMobileRelease" : "false",
+      "swaHomePhoneRelease" : "false",
+      "company" : "MAKE Corporation",
+      "swaContractorStartDate" : "2021-08-09",
+      "swaContractorExpirationDate" : "2022-09-09",
+      "contractorType" : "Contingent Labor"
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  }
+}

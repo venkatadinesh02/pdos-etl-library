@@ -1,0 +1,88 @@
+{
+    "mappings": {
+      "dynamic": true,
+    "properties": {
+      "jobProfileID": {
+        "type": "keyword"
+      },
+      "jobLevel": {
+        "type": "keyword"
+      },
+      "compensationGrade": {
+        "type": "keyword"
+      }
+    },
+    "dynamic_templates": [
+      {
+        "dates": {
+          "path_match": "*Time*",
+          "mapping": {
+            "type": "date",
+            "format": "date_time_no_millis"
+          }
+        }
+      },
+      {
+        "classifications": {
+          "path_match": "*jobClassifications",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "booleans": {
+          "match_mapping_type": "boolean",
+          "mapping": {
+            "type": "boolean"
+          }
+        }
+      },
+
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "text",
+            "normalizer": "sanitized",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "countsAndAmounts": {
+          "match_mapping_type": "double",
+          "mapping": {
+            "type": "double"
+          }
+        }
+      },
+      {
+        "rates": {
+          "path_match": "*Rate*",
+          "path_unmatch" : "*payRateDatas*",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

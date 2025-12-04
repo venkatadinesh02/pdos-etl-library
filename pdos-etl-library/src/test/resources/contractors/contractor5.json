@@ -1,0 +1,101 @@
+{
+  "header" : {
+    "PdosSourceEventType" : "CONTRACTOR",
+    "eventIdentifier" : "x10013_20220919173516",
+    "sourceSystemExportTimestampUtc" : "2022-09-19T17:35:16Z",
+    "workerSchemaVersion" : "2.1",
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "worker" : {
+    "workerType" : "Contractor",
+    "userId" : "x11022",
+    "personnelNumber" : "11022",
+    "personnelStatusCode" : "C",
+    "personnelStatusDescription" : "Active",
+    "workLocationCodeDescription" : "HDQ",
+    "positionTitle" : "Customer Relations Representative",
+    "leaderData" : [
+      {
+        "supervisorName" : "Haq, Wahaj",
+        "supervisorID" : "10010"
+      }
+    ],
+    "costCenter" : {
+      "organization" : "35001"
+    },
+    "supervisoryOrganization" : {
+      "organizationName" : "Commercial & Planning",
+      "department" : {
+        "code" : "96",
+        "name" : "Technology"
+      }
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "personalInformation" : {
+    "birthDate" : "0505",
+    "name" : {
+      "firstName" : "David",
+      "middleName" : "C",
+      "lastName" : "Brown"
+    },
+    "nickname" : {
+      "firstName" : "Jack"
+    },
+    "identificationData" : [
+      {
+        "country" : "US",
+        "idtype" : "USA-SSN-Last4Digits",
+        "idtypeDescription" : "Last 4 digits of a Social Security Number (SSN)",
+        "identification" : "National",
+        "id" : "1111"
+      }
+    ],
+    "homeAddresses" : [
+      {
+        "municipality" : "McKinney",
+        "region" : "TX",
+        "postalCode" : "75050"
+      }
+    ],
+    "phoneData" : [
+      {
+        "formattedPhoneNumber" : "+12343212342322; 12312312",
+        "phoneAreaCode" : "",
+        "phoneType" : "HOME",
+        "phoneNumber" : "",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Landline"
+      },
+      {
+        "formattedPhoneNumber" : "+1 (312) 5137362",
+        "phoneAreaCode" : "312",
+        "phoneType" : "HOME",
+        "phoneNumber" : "5137362",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Mobile"
+      }
+    ],
+    "personalEmailAddress" : {
+      "emailAddress" : "contractor5@makecor.com"
+    },
+    "workEmailAddress" : {
+      "emailAddress" : "David.Brown@wnco.com"
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  },
+  "sourceSystemAttributes" : {
+    "swaContractorFields" : {
+      "swaCompanyNews" : "false",
+      "swaMobileRelease" : "false",
+      "swaHomePhoneRelease" : "false",
+      "company" : "MAKE Corporation",
+      "swaContractorStartDate" : "2022-08-09",
+      "swaContractorExpirationDate" : "2022-09-09",
+      "contractorType" : "Contingent Labor"
+    },
+    "nodeLastModifiedTime" : "2022-09-19T17:35:16Z"
+  }
+}

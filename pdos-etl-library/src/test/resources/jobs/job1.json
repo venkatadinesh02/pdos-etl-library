@@ -1,0 +1,60 @@
+{
+  "additionalInformation" : {
+    "unionID" : "04",
+    "allowedUnions" : "Res/CSA Agents - IAM (04)",
+    "unionMembership" : "Required"
+  },
+  "jobCategory" : "Direct_Labor",
+  "compensationGrade" : "H28",
+  "lastModifiedDateTime" : "2020-11-06T08:00:00Z",
+  "jobClassifications" : [
+    "USA_EEO_1_5",
+    "USA_AAP_5B",
+    "USA_OCC_5940",
+    "USA_GL_3110",
+    "USA_SPEND_A1",
+    "USA_Travel_Expense_All_Other_Employees",
+    "USA_BACKGROUND_A",
+    "USA_BC2",
+    "USA_RWOP",
+    "USA_WORK_STYLE_WS4",
+    "USA_NonCrew"
+  ],
+  "managementLevel" : "Manager",
+  "jobTitle" : "ceteros definitiones recteque",
+  "payRateDatas" : [
+    {
+      "payRateType" : "Hourly"
+    }
+  ],
+  "jobLevel" : "S2",
+  "inactive" : false,
+  "exemptDatas" : [
+    {
+      "jobExempt" : false
+    }
+  ],
+  "workersCompensationCodes" : [
+    {
+      "workersCompensationCode" : "8810"
+    }
+  ],
+  "header" : {
+    "PdosSourceEventType" : "JOB",
+    "sourceSystemExportFileName" : "TEST_INT5100_IDF_20210923014530-0500.xml",
+    "documentRetentionPolicy" : 30,
+    "fullFile" : true,
+    "currentEntryTime" : "2020-11-06T14:58:14Z",
+    "sourceSystemExportTimestampUtc" : "2021-09-23T06:45:30Z",
+    "jobProfileCount" : 2942,
+    "eventIdentifier" : null,
+    "priorEntryTime" : "2020-11-06T14:54:45Z",
+    "priorEffectiveTime" : "2020-11-06T08:00:00Z",
+    "currentEffectiveTime" : "2020-11-06T08:00:00Z",
+    "jobFamilyCount" : 0
+  },
+  "jobFamilies" : [
+    "Administrative_Support"
+  ],
+  "jobProfileID" : "VY71"
+}

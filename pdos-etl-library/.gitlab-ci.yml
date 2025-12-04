@@ -1,0 +1,13 @@
+variables:
+  ISOLATION_TEST_DISABLED: 'true'
+  JAVA_BUILD_IMAGE: $CENTRAL_ECR/swa-common/general/docker-images/docker-java11-build
+  JUNIT_TEST_XML: build/test-results/test/TEST*.xml
+  SONAR_JAVA_BINARIES: build/classes
+  GRADLE_PUBLISH_DISABLED: 'false'
+  CONFIGURE_DEPLOYMENTS_DISABLED: 'true'
+  PERFORM_VERACODE_SCAN: 'true'
+
+include:
+- project: swa-common/general/devops-pipeline-fragments
+  ref: 4.64.2
+  file: .base-devops.gitlab-ci.yml

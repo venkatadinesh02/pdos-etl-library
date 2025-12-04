@@ -1,0 +1,88 @@
+{
+  "fields" : [
+    {
+      "workerField" : "workLocationCode",
+      "referenceIdType" : "Location_ID",
+      "fieldPath" : "worker.workLocationCode",
+      "arrayPath" : ""
+    },
+    {
+      "workerField" : "workersCompensationCode",
+      "referenceIdType" : "Workers_Compensation_ID",
+      "fieldPath" : "workersCompensationCode",
+      "arrayPath" : "worker.additionalPositionData[0].jobProfileData.workersCompensationCodes"
+    },
+    {
+      "workerField" : "jobClassification",
+      "referenceIdType" : "Job_Classification_Reference_ID",
+      "fieldPath" : "jobClassification",
+      "arrayPath" : "worker.additionalPositionData[0].jobClassificationDatas"
+    },
+    {
+      "workerField" : "jobClassificationGroup",
+      "referenceIdType" : "Job_Classification_Group_ID",
+      "fieldPath" : "jobClassificationGroup",
+      "arrayPath" : "worker.additionalPositionData[0].jobClassificationDatas"
+    },
+    {
+      "workerField" : "ethnicityCode",
+      "referenceIdType" : "Ethnicity_ID",
+      "fieldPath" : "ethnicityCode",
+      "arrayPath" : "eeocInformation.ethnicities"
+    },
+    {
+      "workerField" : "citizenshipStatusCode",
+      "referenceIdType" : "Citizenship_Status_Code",
+      "fieldPath" : "citizenshipStatusCode",
+      "arrayPath" : "eeocInformation.citizenshipStatuses"
+    },
+    {
+      "workerField" : "idtype",
+      "referenceIdType" : "National_ID_Type_Code",
+      "fieldPath" : "idtype",
+      "arrayPath" : "personalInformation.identificationData"
+    },
+    {
+      "workerField" : "compensationChangeReason",
+      "referenceIdType" : "General_Event_Subcategory_ID",
+      "fieldPath" : "compensationChangeReason",
+      "arrayPath" : "compensations.compensationDataEntries"
+    },
+    {
+      "workerField" : "hireReason",
+      "referenceIdType" : "General_Event_Subcategory_ID",
+      "fieldPath" : "sourceSystemAttributes.status.hireReason",
+      "arrayPath" : ""
+    },
+    {
+      "workerField" : "maritalStatus",
+      "referenceIdType" : "Marital_Status_ID",
+      "fieldPath" : "eeocInformation.maritalStatus",
+      "arrayPath" : ""
+    },
+    {
+      "workerField" : "militaryServiceStatus",
+      "referenceIdType" : "Military_Status_ID",
+      "fieldPath" : "eeocInformation.militaryServiceStatus",
+      "arrayPath" : ""
+    },
+    {
+      "workerField" : "leaveOfAbsenceType",
+      "referenceIdType" : "Leave_of_Absence_Type_ID",
+      "fieldPath" : "leaveOfAbsenceType",
+      "arrayPath" : "sourceSystemAttributes.leaveOfAbsences"
+    },
+    {
+      "workerField" : "certification",
+      "referenceIdType" : "Certification_ID",
+      "fieldPath" : "certificationAchievements.certification",
+      "arrayPath" : "sourceSystemAttributes.qualifications"
+    },
+    {
+      "workerField" : "issuerId",
+      "referenceIdType" : "Certification_Issuer_ID",
+      "fieldPath" : "certificationAchievements.issuerId",
+      "arrayPath" : "sourceSystemAttributes.qualifications"
+    }
+  ]
+}

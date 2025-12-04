@@ -1,0 +1,48 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "dynamic_templates": [
+      {
+        "dates": {
+          "match": "*Date*",
+          "mapping": {
+            "type": "date"
+          }
+        }
+      },
+      {
+        "times": {
+          "match": "*Time*",
+          "mapping": {
+            "type": "date"
+          }
+        }
+      },
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      }
+    ],
+    "properties": {
+      "organizationType": {
+        "type": "keyword"
+      },
+      "organizationSubtype": {
+        "type": "keyword"
+      },
+      "organizationID": {
+        "type": "keyword"
+      }
+    }
+  }
+}

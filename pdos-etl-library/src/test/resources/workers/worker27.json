@@ -1,0 +1,453 @@
+{
+  "sourceSystemAttributes" : {
+    "summary" : {
+      "name" : "Lindsay Adams"
+    },
+    "relatedPersons" : [
+      {
+        "gender" : "Male",
+        "nameDatas" : [
+          {
+            "nameType" : "Legal",
+            "firstName" : "com.swacorp.monarchcloudautomaton.Test",
+            "lastName" : "Dependent",
+            "reportingName" : "Dependent, com.swacorp.monarchcloudautomaton.Test middle",
+            "formattedName" : "com.swacorp.monarchcloudautomaton.Test Dependent",
+            "middleName" : "middle"
+          }
+        ],
+        "relatedPersonTypes" : [
+          "Dependent"
+        ],
+        "relationship" : "Spouse",
+        "relatedPersonID" : "9ef41b932fd20156014cba2e0e058d01",
+        "birthDate" : "2001-01-01",
+        "addressDatas" : [
+          {
+            "country" : "ITALY",
+            "addressLineDatas" : [
+              {
+                "label" : "Address Line 1",
+                "value" : "5343 Cromwell Shore"
+              }
+            ],
+            "addressType" : "HOME",
+            "isPrimary" : true,
+            "postalCode" : "75244",
+            "municipality" : "Houston",
+            "addressIsPublic" : "false",
+            "region" : "Arizona"
+          }
+        ],
+        "phoneDatas" : [
+          {
+            "formattedPhoneNumber" : "+1 (469) 2587979",
+            "phoneAreaCode" : "469",
+            "phoneType" : "HOME",
+            "phoneNumber" : "2587979",
+            "isPrimary" : true,
+            "internationalPhoneCode" : "1",
+            "phoneDeviceType" : "Landline",
+            "phoneIsPublic" : false
+          }
+        ]
+      }
+    ],
+    "additionalInformation" : {
+      "revisedSeniorityDate" : "2011-11-27",
+      "categorySeniority" : "2010-03-23",
+      "integrationSeniority" : "2009-04-14",
+      "fMLAhours" : "0",
+      "unionSeniorityDate" : "2013-03-12",
+      "seniorityRankingNumber" : "14965",
+      "contractDate" : "2007-04-03",
+      "dateOfDeath" : "2000-05-04",
+      "unionMembership" : "Pilots - SWAPA (02)",
+      "injuryDate" : "2004-03-24",
+      "travelBenefitsEffectiveDate" : "2001-01-02",
+      "yearsOfService" : "15",
+      "travelBenefitsStatus" : "Yes",
+      "intCASSStatus" : "I-Internal",
+      "oJIDays" : "0",
+      "supervisorPositionID" : "P-42042637",
+      "workLocationTimeZone" : "GMT-06:00 Central Time (Chicago)",
+      "kCMStatus" : "A-Approved",
+      "unionStartDate" : "2014-12-30",
+      "aTLSeniorityDate" : "2011-06-09",
+      "mailCode" : "MDW 9FA",
+      "unionRequired" : "true",
+      "sWACASSEffectiveDate" : "2011-01-23",
+      "wNSLISeniority" : "2005-12-20",
+      "eOC90" : "2001-11-28",
+      "kCMEffectiveDate" : "2020-07-15",
+      "adjustedStepDate" : "2013-11-19",
+      "unionMembershipType" : "Regular - Active - Pays Dues",
+      "externalDisabilityStatus" : "No, I Don't Have A Disability, Or A History/Record Of Having A Disability",
+      "intCASSEffectiveDate" : "2014-02-15",
+      "sWACASSStatus" : "I-Internal",
+      "baseSTNDate" : "2016-08-20",
+      "welfareEOCDate" : "2023-02-25T14:43:29",
+      "eOC" : "2001-06-11",
+      "vacationDays" : "2",
+      "militarySpouse" : "false",
+      "dualSeniorityDate" : "2011-06-25",
+      "unionEndDate" : "2024-09-18",
+      "sickDays" : "0",
+      "longevityDate" : "2013-01-30",
+      "seniorityDate" : "2013-03-12",
+      "unionActiveDate" : "2014-12-30"
+    },
+    "nodeLastModifiedTime" : "2023-11-03T07:00:00Z",
+    "lastModifiedDate" : "2020-10-28T07:00:00Z",
+    "personal" : {
+      "cityOfBirth" : "Emerald City",
+      "countryOfBirth" : "US",
+      "regionOfBirth" : "Texas"
+    },
+    "sourceHeader" : {
+      "workerCount" : 1,
+      "documentRetentionPolicy" : 30,
+      "fullFile" : false,
+      "currentEntryTime" : "2020-10-28T20:56:23Z",
+      "version" : "34.0",
+      "priorEntryTime" : "2020-10-26T05:00:00Z",
+      "priorEffectiveTime" : "2020-10-26T07:00:00Z",
+      "currentEffectiveTime" : "2020-10-28T07:00:00Z"
+    },
+    "status" : {
+      "returnUnknown" : false,
+      "notReturning" : false,
+      "hireRescinded" : false,
+      "firstDayOfWork" : "1980-04-02",
+      "active" : true,
+      "retired" : false,
+      "activeStatusDate" : "1980-04-02",
+      "seniorityDate" : "1984-05-30",
+      "terminated" : false,
+      "rehire" : false
+    }
+  },
+  "compensations" : {
+    "nodeLastModifiedTime" : "2023-11-03T07:00:00Z",
+    "compensationDataEntries" : [
+      {
+        "basePayFrequency" : "Semimonthly",
+        "totalBasePay" : "5753.5",
+        "positionID" : "42007011",
+        "compensationChangeReason" : "Request_Compensation_Change_Conversion_Conversion",
+        "totalAnnualBasePay" : "138084",
+        "basePayCurrency" : "USD",
+        "effectiveDate" : "2019-06-01"
+      }
+    ]
+  },
+  "transactionLogData" : {
+    "nodeLastModifiedTime" : "2023-11-03T07:00:00Z",
+    "transactionLogEntries" : [
+      {
+        "transactionEntryMoment" : "2020-10-26T15:27:03Z",
+        "transactionLogWID" : "9ef41b932fd2013be349bb2e0e059001",
+        "transactionEffectiveMoment" : "2020-10-26T15:27:03Z",
+        "isRescindOrRescinded" : false,
+        "isCorrectionOrCorrected" : false,
+        "transactionLogDescription" : "Dependent Change - Event Lite Type for Lindsay Adams (3181) on 10/26/2020 08:27:03.830",
+        "transactionLogType" : "Dependent Change"
+      },
+      {
+        "transactionEntryMoment" : "2020-10-26T15:27:03Z",
+        "transactionLogWID" : "9ef41b932fd201676177ad2e0e058001",
+        "transactionEffectiveMoment" : "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded" : false,
+        "isCorrectionOrCorrected" : false,
+        "transactionLogDescription" : "Dependent Event: Lindsay Adams (3181) - Dispatcher on 10/26/2020",
+        "transactionLogType" : "Dependent Event"
+      },
+      {
+        "transactionEntryMoment" : "2020-10-26T15:27:03Z",
+        "transactionLogWID" : "9ef41b932fd201676177ad2e0e058001",
+        "transactionEffectiveMoment" : "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded" : false,
+        "isCorrectionOrCorrected" : false,
+        "transactionLogDescription" : "Dependent Event: Lindsay Adams (3181) - Dispatcher on 10/26/2020",
+        "transactionLogType" : "Dependent Event"
+      }
+    ],
+    "duplicateRescindList" : [ ]
+  },
+  "personalInformation" : {
+    "nodeLastModifiedTime" : "2023-11-03T07:00:00Z",
+    "identificationData" : [
+      {
+        "country" : "ITALY",
+        "idtype" : "Contractor",
+        "identification" : "Passport",
+        "id" : "215882960",
+        "expirationDate" : "2015-12-21"
+      }
+    ],
+    "workEmailAddress" : {
+      "emailIsPublic" : true,
+      "emailAddress" : "Lindsay.Adams@example.com",
+      "emailType" : "WORK",
+      "isPrimary" : true
+    },
+    "name" : {
+      "nameType" : "Legal",
+      "firstName" : "Lindsay",
+      "lastName" : "Adams",
+      "reportingName" : "Adams, Lindsay",
+      "formattedName" : "Lindsay Adams",
+      "middleName" : ""
+    },
+    "phoneData" : [
+      {
+        "formattedPhoneNumber" : "+1 (469) 2487779",
+        "phoneAreaCode" : "469",
+        "phoneType" : "HOME",
+        "phoneNumber" : "2487779",
+        "isPrimary" : true,
+        "internationalPhoneCode" : "1",
+        "phoneDeviceType" : "Landline",
+        "phoneIsPublic" : false
+      }
+    ],
+    "birthDate" : "1954-04-04",
+    "homeAddresses" : [
+      {
+        "country" : "ITALY",
+        "addressLineDatas" : [
+          {
+            "label" : "Address Line 1",
+            "value" : "4030 Crowning Shore"
+          }
+        ],
+        "addressType" : "HOME",
+        "isPrimary" : true,
+        "postalCode" : "75644",
+        "municipality" : "Houston",
+        "addressIsPublic" : "false",
+        "region" : "Arizona"
+      }
+    ]
+  },
+  "header" : {
+    "workerSchemaVersion" : "2.0",
+    "entityVersion" : 1,
+    "PdosSourceEventType" : "WORKER",
+    "sourceSystemExportFileName" : null,
+    "nodeLastModifiedTime" : "2024-01-12T17:08:09Z",
+    "sourceSystemExportTimestampUtc" : "2023-11-03T07:00:00Z",
+    "eventIdentifier" : null
+  },
+  "worker" : {
+    "workerType" : "Employee",
+    "originalHireDate" : "1980-04-02",
+    "positionTitle" : "Dispatcher",
+    "supervisoryOrganization" : {
+      "organizationType" : "Supervisory",
+      "organizationName" : "Learning Technology Digital & LMS",
+      "organization" : "O-41000845",
+      "organizationData" : {
+        "organizationDescription" : "11 Learning Technology Digital & LMS",
+        "additionalInformation" : {
+          "code" : "11",
+          "name" : "SWA University",
+          "effectiveDate" : "1900-01-01",
+          "startDate" : "1900-01-01"
+        },
+        "inactive" : false,
+        "manager" : "123456",
+        "superiorOrganization" : "O-50160133",
+        "organizationCode" : "11",
+        "primaryBusinessSiteReference" : "HDQ",
+        "organizationHierarchy" : "/O-41000106/O-41000917/O-50988755/O-50145450/O-50160133/O-41000845/",
+        "leadershipRoleAssignees" : [
+          "123456"
+        ]
+      },
+      "department" : {
+        "code" : "11",
+        "name" : "SWA University"
+      },
+      "organizationSubtype" : "Team"
+    },
+    "costCenter" : {
+      "organizationType" : "Cost_Center",
+      "organizationName" : "Dispatch Operations",
+      "organization" : "O-13002036",
+      "organizationSubtype" : "Cost_Center"
+    },
+    "workLocationDescription" : "TX-Headquarters-HDQ",
+    "workPhoneData" : [
+      {
+        "formattedPhoneNumber" : "+1 (469) 7030130",
+        "phoneAreaCode" : "469",
+        "phoneType" : "WORK",
+        "phoneNumber" : "7030130",
+        "isPrimary" : true,
+        "internationalPhoneCode" : "1",
+        "phoneDeviceType" : "Landline",
+        "phoneIsPublic" : true
+      }
+    ],
+    "userId" : "E222222",
+    "leaderData" : [
+      {
+        "supervisorName" : "Bobby Loeb",
+        "supervisorID" : "212121"
+      }
+    ],
+    "workLocationCode" : "HDQ",
+    "nodeLastModifiedTime" : "2020-11-06T08:00:00Z",
+    "personnelNumber" : "222222",
+    "additionalPositionData" : [
+      {
+        "payRateType" : "Salary",
+        "jobCategory" : "Direct_Labor",
+        "excludeFromHeadcount" : false,
+        "businessSiteMunicipality" : "Houston",
+        "managementLevel" : "Individual_Contributor",
+        "businessSiteCountry" : "ITALY",
+        "organizationDatas" : [
+          {
+            "organizationType" : "Company",
+            "organizationName" : "Southwest Airlines Co.",
+            "organization" : "O-45806900",
+            "organizationSubtype" : "Company"
+          }
+        ],
+        "primaryPosition" : true,
+        "businessSiteRegion" : "Arizona",
+        "employeeType" : "Regular",
+        "positionID" : "42007011",
+        "businessSitePostalCode" : "75235",
+        "jobProfileData" : {
+          "additionalInformation" : {
+            "unionID" : "04",
+            "allowedUnions" : "Res/CSA Agents - IAM (04)",
+            "unionMembership" : "Required"
+          },
+          "compensationGrade" : "H28",
+          "inactive" : false,
+          "exemptDatas" : [
+            {
+              "jobExempt" : false
+            }
+          ],
+          "workersCompensationCodes" : [
+            {
+              "workersCompensationCode" : "8810"
+            }
+          ],
+          "jobTitle" : "Doctor",
+          "payRateDatas" : [
+            {
+              "payRateType" : "Hourly"
+            }
+          ],
+          "jobLevel" : "S2"
+        },
+        "businessTitle" : "Dispatcher",
+        "positionTimeTypes" : [
+          "Full_time"
+        ],
+        "jobExempt" : true,
+        "jobFamilies" : [
+          "Operations_Control"
+        ],
+        "jobClassificationDatas" : [
+          {
+            "jobClassificationGroup" : "USA_AAP",
+            "jobClassification" : "USA_AAP_2G"
+          },
+          {
+            "jobClassificationGroup" : "USA_FAA_SS",
+            "jobClassification" : "USA_FAASS_Aircraft_Dispatcher"
+          },
+          {
+            "jobClassificationGroup" : "USA_Working_Style",
+            "jobClassification" : "USA_WORK_STYLE_WS1"
+          },
+          {
+            "jobClassificationGroup" : "USA_BC",
+            "jobClassification" : "USA_BC1"
+          },
+          {
+            "jobClassificationGroup" : "USA_Payroll_Area",
+            "jobClassification" : "USA_NonCrew"
+          },
+          {
+            "jobClassificationGroup" : "USA_OCC",
+            "jobClassification" : "USA_OCC_9040"
+          },
+          {
+            "jobClassificationGroup" : "USA_Travel_Expense_Type",
+            "jobClassification" : "USA_Travel_Expense_All_Other_Employees"
+          },
+          {
+            "jobClassificationGroup" : "USA_Background _Check_Pkg",
+            "jobClassification" : "USA_BACKGROUND_D_S"
+          },
+          {
+            "jobClassificationGroup" : "USA_GL",
+            "jobClassification" : "USA_GL_2660"
+          },
+          {
+            "jobClassificationGroup" : "USA_EEO_1",
+            "jobClassification" : "USA_EEO_1_2"
+          },
+          {
+            "jobClassificationGroup" : "Hearing_Shoebox",
+            "jobClassification" : "Hearing_Shoebox"
+          }
+        ],
+        "effectiveDate" : "1980-04-02"
+      }
+    ],
+    "personnelStatusDescription" : "Active",
+    "workAddresses" : [
+      {
+        "country" : "ITALY",
+        "addressLineDatas" : [
+          {
+            "label" : "Address Line 1",
+            "value" : "2702 Love Field Dr"
+          }
+        ],
+        "addressType" : "WORK",
+        "isPrimary" : true,
+        "postalCode" : "75235",
+        "municipality" : "Houston",
+        "addressIsPublic" : "true",
+        "region" : "Arizona"
+      }
+    ],
+    "personnelStatusCode" : "A",
+    "continuousServiceDate" : "2022-04-02",
+    "jobProfileID" : "232B"
+  },
+  "eeocInformation" : {
+    "genderDescription" : "Female",
+    "ethnicities" : [
+      {
+        "ethnicityCode" : "USA_White"
+      }
+    ],
+    "nodeLastModifiedTime" : "2024-01-12T17:08:09Z",
+    "hispanicOrLatino" : false,
+    "citizenshipStatuses" : [
+      {
+        "citizenshipStatusCode" : "USA_Citizen",
+        "citizenshipStatusCodeDescription" : "Global Marketing Representative"
+      },
+      {
+        "citizenshipStatusCode" : "FRA_Citizen"
+      }
+    ],
+    "maritalStatusDescription" : "District Developer",
+    "maritalStatus" : "USA_Single"
+  },
+  "businessProcessReasons" : {
+    "nodeLastModifiedTime" : "2023-11-03T07:00:00Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "organizationID" : "O-41000106",
+  "organizationCode" : "00",
+  "organizationType" : "Supervisory",
+  "organizationName" : "Chairman & CEO",
+  "organizationDescription" : "00 Chairman & CEO (Gary Kelly (8431))",
+  "organizationSubtype" : "Division",
+  "inactive" : false,
+  "manager" : "8431",
+  "leadershipRoleAssignees" : [
+    "8431"
+  ],
+  "superiorOrganization" : "SWA_TOP",
+  "primaryBusinessSiteReference" : "HDQ",
+  "additionalInformation" : {
+    "effectiveDate" : "1900-01-01",
+    "startDate" : "1900-01-01",
+    "code" : "00",
+    "name" : "CEO Division"
+  },
+  "sourceHeader" : {
+    "priorEntryTime" : "2020-10-16T20:27:10Z",
+    "currentEntryTime" : "2020-10-20T14:48:56Z",
+    "priorEffectiveTime" : "2020-10-16T07:00:00Z",
+    "currentEffectiveTime" : "2020-10-20T07:00:00Z",
+    "fullFile" : true,
+    "documentRetentionPolicy" : 30,
+    "recordCount" : 2
+  },
+  "lastModifiedDateTime" : "2020-10-20T07:00:00Z",
+  "organizationHierarchy" : "/O-41000106/"
+}

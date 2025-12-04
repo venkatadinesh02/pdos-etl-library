@@ -1,0 +1,614 @@
+{
+  "header": {
+    "sourceSystemExportFileName": "worker7.xml",
+    "sourceSystemExportTimestampUtc": "2020-03-19T19:36:41Z",
+    "eventIdentifier": "1000000_worker7",
+    "workerSchemaVersion": "2.0",
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "PdosSourceEventType": "WORKER"
+  },
+  "worker": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "originalHireDate": "2019-04-08",
+    "continuousServiceDate": "2019-04-08",
+    "terminationDate": "1900-01-01",
+    "workerType": "employee",
+    "personnelNumber": "1000000",
+    "userId": "e1000000",
+    "personnelStatusCode": "A",
+    "personnelStatusDescription": "Active",
+    "supervisoryOrganization": {
+      "organizationType": "Supervisory",
+      "organizationName": "PWM Station - Ground Operations",
+      "organization": "O-50224187",
+      "organizationSubtype": "Team",
+      "department": {
+        "code": "09",
+        "name": "Power Plant"
+      },
+      "organizationData": {
+        "additionalInformation": {
+          "code": "03",
+          "name": "Ground Operations",
+          "effectiveDate": "1900-01-01",
+          "startDate": "1900-01-01"
+        },
+        "manager": "200000",
+        "organizationDescription": "03 AMA Station - Ground Operations (Ryan Christenson (107451))",
+        "primaryBusinessSiteReference": "AMA",
+        "inactive": true,
+        "superiorOrganization": "O-41000036",
+        "organizationCode": "03",
+        "leadershipRoleAssignees": [
+          "107451"
+        ],
+        "organizationHierarchy": "/O-41000106/O-50963274/"
+      }
+    },
+    "positionTitle": "Nuclear Safety Inspector",
+    "jobProfileID": "14B",
+    "workLocationCodeDescription": "SF-Headquarters-SMP",
+    "workLocationCode": "SMP",
+    "workLocationDescription" : "Conversion",
+    "leaderData": [
+      {
+        "supervisorName": "M Burns",
+        "supervisorID": "81897"
+      }
+    ],
+    "costCenter": {
+      "organizationType": "Cost_Center",
+      "organizationName": "PWM Station",
+      "organization": "12000",
+      "organizationSubtype": "Cost_Center",
+      "organizationData": {
+        "additionalInformation": {
+          "effectiveDate": "1900-01-01"
+        },
+        "manager": "44555",
+        "organizationDescription": "14592 PWM Station",
+        "inactive": false,
+        "organizationCode": "14592",
+        "leadershipRoleAssignees": [
+          "95915"
+        ]
+      }
+    },
+    "workAddresses": [
+      {
+        "addressLineDatas": [
+          {
+            "label": "Address Line 1",
+            "value": "1370 Sunset Cliffs Blvd"
+          }
+        ],
+        "addressType": "WORK",
+        "isPrimary": true,
+        "municipality": "San Diego",
+        "submunicipality": [
+          "unknown"
+        ],
+        "region": "California",
+        "subregion": [
+          "unknown"
+        ],
+        "postalCode": "75244",
+        "country": "US",
+        "addressIsPublic": "true",
+        "regionDescription": "CA",
+        "regionCountryDescription": "USA-CA"
+      }
+    ],
+    "workPhoneData": [
+      {
+        "formattedPhoneNumber": "+1 (469) 2587977",
+        "phoneAreaCode": "469",
+        "phoneType": "WORK",
+        "phoneNumber": "2587977",
+        "isPrimary": true,
+        "internationalPhoneCode": "1",
+        "phoneExtension": "unknown",
+        "phoneDeviceType": "Landline",
+        "phoneIsPublic": false
+      }
+    ],
+    "additionalPositionData": [
+      {
+        "jobProfileData": {
+          "compensationGrade": "H28",
+          "jobTitle": "Station Services Specialist",
+          "payRateDatas": [
+            {
+              "payRateType": "Hourly"
+            }
+          ],
+          "jobLevel": "S2",
+          "inactive": false,
+          "exemptDatas": [
+            {
+              "jobExempt": false
+            }
+          ],
+          "workersCompensationCodes": [
+            {
+              "workersCompensationCode": "8809",
+              "workersCompensationCodeDescription": "8809 - Corp Officer (United States of America)"
+            }
+          ]
+        },
+        "payRateType": "Hourly",
+        "jobCategory": "Direct_Labor",
+        "excludeFromHeadcount": false,
+        "employeeType": "Regular",
+        "managementLevel": "Supervisor_Team_Lead",
+        "organizationDatas": [
+          {
+            "organizationType": "Pay_Group",
+            "organizationName": "S2 - Non-Crew",
+            "organization": "PAY_GROUP-6-11",
+            "organizationSubtype": "Pay_Group",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "inactive": false,
+              "organizationCode": "S2",
+              "organizationDescription": "S2 - Non-Crew"
+            }
+          },
+          {
+            "organizationType": "Company",
+            "organizationName": "Southwest Airlines Co.",
+            "organization": "9001",
+            "organizationSubtype": "Company",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "inactive": false,
+              "organizationCode": "9001",
+              "organizationDescription": "Southwest Airlines Co."
+            }
+          },
+          {
+            "organizationType": "Cost_Center_Hierarchy",
+            "organizationName": "ALL Southwest Cost Centers",
+            "organization": "CUSTOM_ORGANIZATION-6-1",
+            "organizationSubtype": "Cost_Center",
+            "organizationData": {
+              "additionalInformation": {
+                "effectiveDate": "1900-01-01"
+              },
+              "manager": "95915",
+              "organizationDescription": "ALL Southwest Cost Centers",
+              "inactive": false,
+              "leadershipRoleAssignees": [
+                "95915"
+              ]
+            }
+          }
+        ],
+        "primaryPosition": true,
+        "positionID": "P-50239427",
+        "businessSiteAddressLineData": [
+          {
+            "label": "Address Line 1",
+            "value": "1234 SWA Lane"
+          }
+        ],
+        "businessSiteMunicipality": "Portland",
+        "businessSiteRegion": "California",
+        "businessSitePostalCode": "04102",
+        "businessSiteCountry": "US",
+        "businessTitle": "Customer Service Supervisor II",
+        "positionTimeTypes": [
+          "Full_time"
+        ],
+        "jobExempt": false,
+        "jobFamilies": [
+          "Passenger_Cargo_Services"
+        ],
+        "jobClassificationDatas": [
+          {
+            "jobClassificationGroup": "USA_Working_Style",
+            "jobClassification": "USA_WORK_STYLE_WS3",
+            "jobClassificationDescription": "D3 - 250 (Spend Authority Level)",
+            "jobClassificationGroupDescription": "Work Style"
+          },
+          {
+            "jobClassificationGroup": "USA_Background _Check_Pkg",
+            "jobClassificationGroupDescription": "Background Check",
+            "jobClassification": "USA_BACKGROUND_A_S",
+            "jobClassificationDescription": "A.S - Package A - Safety Sensitive (Background Check Package-United States of America)"
+          }
+        ],
+        "effectiveDate": "2020-11-13"
+      }
+    ]
+  },
+  "eeocInformation": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "genderDescription": "Female",
+    "ethnicities": [
+      {
+        "ethnicityCode": "USA_White",
+        "ethnicityCodeDescription": "White (Not Hispanic or Latino) (United States of America)"
+      }
+    ],
+    "citizenshipStatuses": [
+      {
+        "citizenshipStatusCode": "USA_Citizen",
+        "citizenshipStatusCodeDescription": "Citizen (United States of America)"
+      }
+    ],
+    "nationality": "unknown",
+    "hispanicOrLatino": false,
+    "maritalStatus": "USA_Single",
+    "maritalStatusDescription": "Single (United States of America)",
+    "militaryServiceDischargeDate": "2020-09-01",
+    "militaryServiceStatus": "Active",
+    "militaryStatusStatusDescription": "Active (United States of America)"
+  },
+  "personalInformation": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "name": {
+      "nameType": "Legal",
+      "firstName": "Homer",
+      "lastName": "Simpson",
+      "reportingName": "Simpson, Homer Jay",
+      "formattedName": "Homer Simpson",
+      "middleName": "Jay",
+      "secondaryLastName": "Simpson",
+      "socialSuffix": "Mr"
+    },
+    "nickname": {
+      "nameType": "Preferred",
+      "firstName": "Homer",
+      "lastName": "Simpson",
+      "reportingName": "Simpson, Homer Jay",
+      "formattedName": "Homer Simpson",
+      "middleName": "Jay",
+      "secondaryLastName": "Simpson",
+      "socialSuffix": "Mr"
+    },
+    "personalEmailAddress": {
+      "emailIsPublic": false,
+      "emailAddress": "hsimpson@example.com",
+      "emailType": "HOME",
+      "isPrimary": true
+    },
+    "workEmailAddress": {
+      "emailIsPublic": true,
+      "emailAddress": "homer.simpson@wncoexample.com",
+      "emailType": "WORK",
+      "isPrimary": true
+    },
+    "phoneData": [
+      {
+        "formattedPhoneNumber": "+1 (469) 6008000",
+        "phoneAreaCode": "469",
+        "phoneType": "HOME",
+        "phoneNumber": "6008000",
+        "isPrimary": true,
+        "internationalPhoneCode": "1",
+        "phoneExtension": "unknown",
+        "phoneDeviceType": "Mobile",
+        "phoneIsPublic": false
+      }
+    ],
+    "homeAddresses": [
+      {
+        "addressLineDatas": [
+          {
+            "label": "Address Line 1",
+            "value": "742 Evergreen Terrace"
+          }
+        ],
+        "addressType": "HOME",
+        "addressUsages": [
+          "Permanent"
+        ],
+        "isPrimary": true,
+        "municipality": "Springfield",
+        "region": "California",
+        "postalCode": "75000",
+        "country": "US",
+        "addressIsPublic": "false"
+      }
+    ],
+    "birthDate": "1956-12-05",
+    "identificationData": [
+      {
+        "country": "US",
+        "idtype": "USA-SSN",
+        "idtypeDescription": "Social Security Number (SSN)",
+        "identification": "SSN",
+        "id": "333000960",
+        "expirationDate": "2025-12-21",
+        "issuedDate": "1990-01-01",
+        "verificationDate": "1990-01-01",
+        "issuingAgency": "unknown",
+        "series": "unknown",
+        "region": "unknown",
+        "authority": "unknown"
+      },
+      {
+        "country": "US",
+        "idtype": "USA-ITIN",
+        "idtypeDescription": "U.S. Individual Taxpayer Identification Number (ITIN)",
+        "identification": "ITIN",
+        "id": "519032109",
+        "expirationDate": "2024-04-14",
+        "issuedDate": "1990-01-01",
+        "verificationDate": "1990-01-01",
+        "issuingAgency": "unknown",
+        "series": "unknown",
+        "region": "unknown",
+        "authority": "unknown"
+      }
+    ]
+  },
+  "compensations": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "compensationDataEntries": [
+      {
+        "basePayFrequency": "Semimonthly",
+        "totalBasePay": "5753.5",
+        "positionID": "P-42007011",
+        "allowancePlanAssignments" : [
+          {
+            "amount" : "0.50",
+            "allowancePlanWID" : "e3463a34632452e13252983624a",
+            "name" : "Sample Plan",
+            "startDate" : "2021-02-16",
+            "endDate" : "2021-08-15"
+          }
+        ],
+        "compensationChangeReason": "Request_Compensation_Change_Conversion_Conversion",
+        "compensationChangeReasonDescription": "Request Compensation Change > Conversion > Conversion",
+        "totalAnnualBasePay": "138083",
+        "basePayCurrency": "USD",
+        "effectiveDate": "2019-06-01"
+      }
+    ]
+  },
+  "transactionLogData": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "transactionLogEntries": [
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "9ef41b932fd2013be349bb2e0e059001",
+        "transactionEffectiveMoment": "2020-10-26T15:27:03Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Dependent Change - Event Lite Type for Roni Mars (3181) on 10/26/2020 08:27:03.830",
+        "transactionLogType": "Request Compensation Change",
+        "businessProcessEventData": {
+          "wid": "9ef41b932fd2013be349bb2e0e059001",
+          "status": "Successfully Completed",
+          "completedDateTime": "2020-10-24T19:30:34.825-07:00",
+          "effectiveDate": "2020-10-24",
+          "businessProcessReasonCategoryText": "Data Changes",
+          "businessProcessReasonText": "Adjustment",
+          "businessProcessName": "Request Compensation Change",
+          "businessProcessReason": "Data Change > Data Changes > Change Job Details"
+        }
+      },
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "9ef41b932fd201676177ad2e0e058001",
+        "transactionEffectiveMoment": "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Dependent Event: Roni Mars (3181) - Dispatcher on 10/26/2020",
+        "transactionLogType": "Dependent Event",
+        "businessProcessEventData": {
+          "wid": "9ef41b932fd201676177ad2e0e058001",
+          "status": "Successfully Completed",
+          "completedDateTime": "2020-10-24T19:30:34.825-07:00",
+          "effectiveDate": "2020-10-24",
+          "businessProcessReasonCategoryText": "Transfer",
+          "businessProcessReasonText": "Move to Another Manager",
+          "businessProcessName": "Dependent Event",
+          "businessProcessReason": "Transfer > Transfer > Move to Another Manager"
+        }
+      },
+      {
+        "transactionEntryMoment": "2020-10-26T15:27:03Z",
+        "transactionLogWID": "0ccf9515d2930111e4f2d5d97b0a4a2e",
+        "transactionEffectiveMoment": "2020-10-26T07:00:00Z",
+        "isRescindOrRescinded": false,
+        "isCorrectionOrCorrected": false,
+        "transactionLogDescription": "Compensation Change: Roni Mars (3181) - 50239427 Customer Contract Service Lead",
+        "transactionLogType": "Propose Compensation Change"
+      }
+    ]
+  },
+  "sourceSystemAttributes": {
+    "nodeLastModifiedTime": "2020-03-19T19:36:41Z",
+    "summary": {
+      "name": "Veronica Mars"
+    },
+    "relatedPersons": [
+      {
+        "nameDatas": [
+          {
+            "nameType": "Legal",
+            "firstName": "Lianne",
+            "lastName": "Mars",
+            "middleName": "James",
+            "reportingName": "Mars, Lianne",
+            "formattedName": "Lianne Mars",
+            "secondaryLastName": "Venus",
+            "socialSuffix": "Mrs"
+          }
+        ],
+        "gender": "Female",
+        "birthDate": "1900-01-01",
+        "relatedPersonTypes": [
+          "Emergency Contact"
+        ],
+        "relationship": "Spouse",
+        "relatedPersonID": "a719de7e57d801c9e71863ea210167b0",
+        "addressDatas": [
+          {
+            "country": "US",
+            "addressLineDatas": [
+              {
+                "label": "Address Line 1",
+                "value": "39 Middle Rd"
+              }
+            ],
+            "addressType": "HOME",
+            "isPrimary": true,
+            "postalCode": "04043",
+            "municipality": "San Diego",
+            "addressIsPublic": "false",
+            "region": "California"
+          }
+        ],
+        "emailDatas": [
+          {
+            "emailType": "WORK",
+            "emailIsPublic": false,
+            "emailIsPrimary": false,
+            "emailAddress": "lianneM@wnco.com"
+          }
+        ],
+        "phoneDatas": [
+          {
+            "formattedPhoneNumber": "+1 (207) 1421432",
+            "phoneAreaCode": "207",
+            "phoneType": "HOME",
+            "phoneNumber": "1421432",
+            "isPrimary": false,
+            "internationalPhoneCode": "1",
+            "phoneDeviceType": "Landline",
+            "phoneIsPublic": false,
+            "phoneExtension": ""
+          },
+          {
+            "formattedPhoneNumber": "+1 (207) 2314321",
+            "phoneAreaCode": "207",
+            "phoneType": "HOME",
+            "phoneNumber": "2314321",
+            "isPrimary": true,
+            "internationalPhoneCode": "1",
+            "phoneDeviceType": "Landline",
+            "phoneIsPublic": false,
+            "phoneExtension": ""
+          }
+        ]
+      }
+    ],
+    "additionalInformation": {
+      "adjustedStepDate": "2019-04-08",
+      "fMLAhours": "0",
+      "oJIDays": "0",
+      "vacationDays": "0",
+      "kCMEffectiveDate": "2020-07-14",
+      "kCMStatus": "R-Revoked",
+      "sickDays": "0",
+      "eOC90": "90",
+      "eOC": "1900-01-01",
+      "aLDP": "1900-01-01",
+      "dualSeniorityDate": "1900-01-01",
+      "longevityDate": "1900-01-01",
+      "aTLSeniority": "1900-01-01",
+      "wNSLISeniority": "1900-01-01",
+      "categorySeniority": "1900-01-01",
+      "integrationSeniority": "1900-01-01",
+      "baseSTNDate": "1900-01-01",
+      "revisedSeniorityDate": "1900-01-01",
+      "injuryDate": "1900-01-01",
+      "intCASSEffectiveDate": "1900-01-01",
+      "intCASSStatus": "active",
+      "sWACASSEffectiveDate": "1900-01-01",
+      "sWACASSStatus": "active",
+      "seniorityRankingNumber": "1",
+      "welfareEOCDate": "1900-01-01",
+      "contractDate": "1900-01-01",
+      "travelBenefitsEffectiveDate": "1900-01-01",
+      "travelBenefitsStatus": "active",
+      "mailCode": "08",
+      "militarySpouse": false,
+      "supervisorPositionID": "P-123",
+      "unionSeniorityDate": "1900-01-01",
+      "unionStartDate": "1900-01-01",
+      "unionEndDate": "1900-01-01",
+      "unionMembershipType": "active",
+      "unionActiveDate": "1900-01-01",
+      "unionMembership": "Res/CSA Agents - IAM (04)",
+      "workLocationTimeZone": "PST",
+      "unionRequired": "yes",
+      "yearsOfService": "5"
+    },
+    "personal": {
+      "cityOfBirth": "SAN DIEGO",
+      "countryOfBirth": "US",
+      "regionOfBirth": "California"
+    },
+    "leaveOfAbsences": [
+      {
+        "onLeave": false,
+        "leaveStartDate": "1900-01-01",
+        "estimatedLeaveEndDate": "1900-01-01",
+        "leaveEndDate": "1900-01-01",
+        "firstDayOfWork": "1900-01-01",
+        "leaveLastDayOfWork": "1900-01-01",
+        "leaveOfAbsenceType": "Military_Caregiver",
+        "leaveOfAbsenceTypeDescription": "United States of America > Military Caregiver",
+        "benefitsEffect": false,
+        "payrollEffect": false,
+        "paidTimeOffAccrualEffect": false,
+        "continuousServiceAccrualEffect": false
+      }
+    ],
+    "qualifications": [
+      {
+        "certificationAchievements": {
+          "certificationAchievementId": "unknown",
+          "certification": "AC_Tech_A_P_License",
+          "certificationDescription": "AC Technician A&P License - Federal Aviation Administration",
+          "certificationCountry": "unknown",
+          "certificationName": "unknown",
+          "certificationIssuer": "Federal Aviation Administration",
+          "certificationNumber": "unknown",
+          "issuedDate": "1900-01-01",
+          "expirationDate": "1900-01-01",
+          "examDate": "1900-01-01",
+          "examScore": "unknown"
+        }
+      }
+    ],
+    "sourceHeader": {
+      "workerCount": 1,
+      "documentRetentionPolicy": 30,
+      "fullFile": false,
+      "currentEntryTime": "2020-11-13T07:15:16Z",
+      "version": "34.0",
+      "priorEntryTime": "2020-11-12T20:44:40Z",
+      "priorEffectiveTime": "2020-11-12T08:00:00Z",
+      "currentEffectiveTime": "2020-11-13T08:00:00Z"
+    },
+    "status": {
+      "hireRescinded": false,
+      "firstDayOfWork": "2019-04-08",
+      "active": true,
+      "retired": false,
+      "activeStatusDate": "2019-04-08",
+      "seniorityDate": "2019-04-08",
+      "terminated": false,
+      "rehire": false,
+      "staffingEvent": "staffingEvent",
+      "staffingEventDate": "1900-01-01",
+      "hireReason": "Hire_Employee_Hire_Employee_New_Hire",
+      "hireReasonDescription": "Hire Employee > Hire Employee > New Hire",
+      "retirementDate": "1900-01-01",
+      "benefitsServiceDate": "1900-01-01",
+      "companyServiceDate": "1900-01-01",
+      "terminationLastDayOfWork": "1900-01-01",
+      "resignationDate": "1900-01-01"
+    }
+  }
+}

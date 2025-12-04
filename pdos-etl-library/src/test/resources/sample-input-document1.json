@@ -1,0 +1,22 @@
+{
+  "PPI": {
+    "nickname": "",
+    "first": "haley",
+    "middle": "anne",
+    "last": "hutson",
+    "effectiveDate": "2020-04-16T10:35:00Z"
+  },
+  "id": "200000",
+  "worker": {
+    "personnelNumber": "200000"
+  },
+  "Job": {
+    "homecity": "DAL",
+    "workingcity": "MCK",
+    "priorCities": ["BOS","CHI"]
+  },
+  "address": {
+    "street": "1234 Someplace Ave, Apt 404",
+    "region": "Texas"
+  }
+}

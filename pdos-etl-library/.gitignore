@@ -1,0 +1,34 @@
+# Eclipse
+*.classpath
+*.project
+.settings/
+bin/
+
+# Gradle
+build/
+.gradle/
+out/
+
+# MounteBank
+mb/
+mb.out
+
+# JAXB
+schema/episodes
+
+# Debug
+debug.txt
+
+# temp directories
+tmp
+log
+logs
+
+# IDE
+.vscode
+.idea
+out/
+*.iml
+
+# Local Build Caches
+build-cache/

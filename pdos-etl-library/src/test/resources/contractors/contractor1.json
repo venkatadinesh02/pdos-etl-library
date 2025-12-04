@@ -1,0 +1,102 @@
+{
+  "header" : {
+    "workerSchemaVersion" : "2.1",
+    "nodeLastModifiedTime" : "2020-03-19T19:36:41Z",
+    "PdosSourceEventType" : "CONTRACTOR",
+    "eventIdentifier" : "x1234_20200416103500",
+    "sourceSystemExportTimestampUtc" : "2020-04-16T10:35:00Z"
+  },
+  "worker" : {
+    "nodeLastModifiedTime" : "2020-03-19T19:36:41Z",
+    "workerType" : "contractor",
+    "userId" : "x1234",
+    "personnelNumber" : "1234",
+    "personnelStatusCode" : "A",
+    "personnelStatusDescription" : "Active",
+    "leaderData" : [
+      {
+        "supervisorName" : "Reggie Smith",
+        "supervisorID" : "exxxxxxx"
+      }
+    ],
+    "costCenter" : {
+      "organization" : "14619"
+    },
+    "workLocationCodeDescription" : "HDQ",
+    "supervisoryOrganization" : {
+      "department" : {
+        "code" : "20",
+        "name" : "Technology"
+      },
+      "organizationName" : "Identity &amp; Access Management 1"
+    },
+    "jobProfileID" : "RM01"
+  },
+  "personalInformation" : {
+    "nodeLastModifiedTime" : "2020-03-19T19:36:41Z",
+    "name" : {
+      "firstName" : "Marsha",
+      "middleName" : "L",
+      "lastName" : "Brock"
+    },
+    "nickname" : {
+      "firstName" : "Marsha"
+    },
+    "birthDate" : "1224",
+    "identificationData" : [
+      {
+        "country" : "US",
+        "idtype" : "USA-SSN-Last4Digits",
+        "idtypeDescription" : "Last 4 digits of a Social Security Number (SSN)",
+        "identification" : "National",
+        "id" : "1111"
+      }
+    ],
+    "homeAddresses" : [
+      {
+        "municipality" : "Ft Worth",
+        "region" : "TX",
+        "postalCode" : "76021"
+      }
+    ],
+    "phoneData" : [
+      {
+        "formattedPhoneNumber" : "+1 (469) 2587978",
+        "phoneAreaCode" : "469",
+        "phoneType" : "HOME",
+        "phoneNumber" : "2587979",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Landline"
+      },
+      {
+        "formattedPhoneNumber" : "+1 (111) 1111111",
+        "phoneAreaCode" : "111",
+        "phoneType" : "HOME",
+        "phoneNumber" : "1111111",
+        "internationalPhoneCode" : "1",
+        "phoneExtension" : "unknown",
+        "phoneDeviceType" : "Mobile"
+      }
+    ],
+    "personalEmailAddress" : {
+      "emailAddress" : "name@something.com"
+    },
+    "workEmailAddress" : {
+      "emailAddress" : "fname.lname@wnco.com"
+    }
+  },
+  "sourceSystemAttributes" : {
+    "nodeLastModifiedTime" : "2020-03-19T19:36:41Z",
+    "swaContractorFields" : {
+      "schemaVersion" : "1.0",
+      "swaCompanyNews" : false,
+      "swaMobileRelease" : false,
+      "swaHomePhoneRelease" : true,
+      "company" : "My Company, Inc",
+      "swaContractorStartDate" : "2020-03-02T10:00:00Z",
+      "swaContractorExpirationDate" : "2021-01-31T23:59:59Z",
+      "contractorType" : "Outsourced"
+    }
+  }
+}

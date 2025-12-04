@@ -1,0 +1,244 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "dynamic_templates": [
+      {
+        "phone": {
+          "path_match": "*phone*",
+          "path_unmatch": "*phoneData*",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "email": {
+          "path_match": "*email*",
+          "path_unmatch": "*emailDatas*",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "pay": {
+          "path_match": "*pay",
+          "mapping": {
+            "type": "double"
+          }
+        }
+      },
+      {
+        "hours": {
+          "path_match": "*hours*",
+          "mapping": {
+            "type": "double"
+          }
+        }
+      },
+      {
+        "days": {
+          "path_match": "*days*",
+          "mapping": {
+            "type": "double"
+          }
+        }
+      },
+      {
+        "dates": {
+          "path_match": "*date*",
+          "mapping": {
+            "type": "date",
+            "format": "yyyy-MM-dd||yyyy-MM-dd-HH:mm||date_time_no_millis"
+          }
+        }
+      },
+      {
+        "moments": {
+          "path_match": "*moment*",
+          "mapping": {
+            "type": "date",
+            "format": "date_time_no_millis"
+          }
+        }
+      },
+      {
+        "times": {
+          "path_match": "*time*",
+          "path_unmatch": "*timeOffService*",
+          "mapping": {
+            "type": "date",
+            "format": "date_time_no_millis"
+          }
+        }
+      },
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      },
+      {
+        "booleans": {
+          "match_mapping_type": "boolean",
+          "mapping": {
+            "type": "boolean"
+          }
+        }
+      },
+      {
+        "countsAndAmounts": {
+          "match_mapping_type": "double",
+          "mapping": {
+            "type": "double"
+          }
+        }
+      }
+    ],
+    "properties": {
+      "compensations": {
+        "type": "object",
+        "properties": {
+          "compensationDataEntries": {
+            "type": "nested",
+            "properties": {
+              "allowancePlanAssignments": {
+                "type": "nested"
+              }
+            }
+          }
+        }
+      },
+      "eeocInformation": {
+        "type": "object",
+        "properties": {
+          "ethnicities": {
+            "type": "nested"
+          },
+          "citizenshipStatuses": {
+            "type": "nested"
+          }
+        }
+      },
+      "personalInformation": {
+        "type": "object",
+        "properties": {
+          "phoneData": {
+            "type": "nested"
+          },
+          "identificationData": {
+            "type": "nested"
+          },
+          "homeAddress": {
+            "properties": {
+              "addressLineDatas": {
+                "type": "nested"
+              },
+              "submunicipalities": {
+                "type": "nested"
+              },
+              "subregions": {
+                "type": "nested"
+              }
+            }
+          }
+        }
+      },
+      "sourceSystemAttributes": {
+        "type": "object",
+        "properties": {
+          "leaveOfAbsences": {
+            "type": "nested"
+          },
+          "qualifications": {
+            "type": "nested"
+          }
+        }
+      },
+      "transactionLogData": {
+        "type": "object",
+        "properties": {
+          "transactionLogEntries": {
+            "type": "nested"
+          }
+        }
+      },
+      "header": {
+        "type": "object"
+      },
+      "worker": {
+        "properties": {
+          "personnelNumber": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "workerType": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          },
+          "leaderData": {
+            "type": "nested"
+          },
+          "additionalPositionData": {
+            "type": "nested",
+            "properties": {
+              "jobClassificationDatas": {
+                "type": "nested"
+              },
+              "organizationDatas": {
+                "type": "nested"
+              }
+            }
+          },
+          "workAddresses": {
+            "type": "nested",
+            "properties": {
+              "addressLineDatas": {
+                "type": "nested"
+              },
+              "submunicipalities": {
+                "type": "nested"
+              },
+              "subregions": {
+                "type": "nested"
+              }
+            }
+          },
+          "workPhoneData": {
+            "type": "nested"
+          }
+        }
+      }
+    }
+  }
+}

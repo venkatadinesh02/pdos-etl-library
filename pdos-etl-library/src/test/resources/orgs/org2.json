@@ -1,0 +1,32 @@
+{
+  "organizationID" : "O-41001070",
+  "organizationCode" : "03",
+  "organizationType" : "Supervisory",
+  "organizationName" : "AMA Freight Agents",
+  "organizationDescription" : "03 AMA Freight Agents (Ryan Christenson (107451) (Inherited))",
+  "organizationSubtype" : "Team",
+  "inactive" : false,
+  "manager" : "107451",
+  "leadershipRoleAssignees" : [
+    "107451"
+  ],
+  "superiorOrganization" : "O-41000106",
+  "primaryBusinessSiteReference" : "AMA",
+  "additionalInformation" : {
+    "effectiveDate" : "1900-01-01",
+    "startDate" : "1900-01-01",
+    "code" : "03",
+    "name" : "Ground Operations"
+  },
+  "sourceHeader" : {
+    "priorEntryTime" : "2020-10-16T20:27:10Z",
+    "currentEntryTime" : "2020-10-20T14:48:56Z",
+    "priorEffectiveTime" : "2020-10-16T07:00:00Z",
+    "currentEffectiveTime" : "2020-10-20T07:00:00Z",
+    "fullFile" : true,
+    "documentRetentionPolicy" : 30,
+    "recordCount" : 2
+  },
+  "lastModifiedDateTime" : "2020-10-20T07:00:00Z",
+  "organizationHierarchy" : "/O-41000106/O-41001070/"
+}

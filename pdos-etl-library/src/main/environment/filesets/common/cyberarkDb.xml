@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans 
+                       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- ####################### Bean definitions for LDAP ID/password ####################### -->
+	<bean id="dbPsdkReq" class="javapasswordsdk.PSDKPasswordRequest">
+		<property name="appID" value="${odsr.cyberark.appid}" />
+		<property name="safe" value="${cyber.ark.db.safe}" />
+		<property name="folder" value="${cyber.ark.folder}" />
+		<property name="object" value="${cyber.ark.db.object}" />
+		<property name="reason" value="$${service.name}-$${service.version}" />
+	</bean>
+
+	<bean id="dbCyberArkCredential" class="org.springframework.beans.factory.config.MethodInvokingFactoryBean" scope="prototype">
+		<property name="targetClass">
+			<value>javapasswordsdk.PasswordSDK</value>
+		</property>
+		<property name="targetMethod">
+			<value>getPassword</value>
+		</property>
+		<property name="arguments">
+			<ref local="dbPsdkReq" />
+		</property>
+	</bean>
+
+	<bean id="dbCyberArkPassword" class="org.springframework.beans.factory.config.MethodInvokingFactoryBean" scope="prototype">
+		<property name="targetObject">
+			<ref local="dbCyberArkCredential" />
+		</property>
+		<property name="targetMethod">
+			<value>getContent</value>
+		</property>
+	</bean>
+
+	<bean id="dbPassword" class="java.lang.String" scope="prototype">
+		<constructor-arg ref="dbCyberArkPassword" />
+	</bean>
+
+</beans>

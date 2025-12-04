@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "dynamic_templates": [
+      {
+        "strings": {
+          "match_mapping_type": "string",
+          "mapping": {
+            "type": "text",
+            "fields": {
+              "raw": {
+                "type": "keyword",
+                "ignore_above": 256
+              }
+            }
+          }
+        }
+      }
+    ],
+    "properties": {
+      "referenceIDType": {
+        "type": "keyword"
+      },
+      "wid": {
+        "type": "keyword"
+      },
+      "id": {
+        "type": "keyword"
+      }
+    }
+  }
+}
